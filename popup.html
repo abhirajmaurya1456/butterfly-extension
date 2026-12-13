@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butterfly Settings</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <div class="brand">
+                <img class="brand-icon" src="icons/icon48.png" alt="Butterfly logo">
+                <div>
+                    <h1>Butterfly</h1>
+                    <p>Magical browser experience</p>
+                </div>
+            </div>
+            <span class="version">V1.0.0</span>
+        </header>
+
+        <section class="settings">
+            <div class="setting-row">
+                <div>
+                    <h3>Butterfly effects</h3>
+                    <p>Enable butterfly animations</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="enabled">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting">
+                <div class="setting-heading">
+                    <label for="opacity">Opacity</label>
+                    <span id="opacityValue">85%</span>
+                </div>
+                <input type="range" id="opacity" min="20" max="100" value="85">
+            </div>
+
+            <div class="setting">
+                <div class="setting-heading">
+                    <label for="size">Butterfly size</label>
+                    <span id="sizeValue">120 px</span>
+                </div>
+                <input type="range" id="size" min="60" max="200" value="120">
+            </div>
+
+            <div class="setting">
+                <div class="setting-heading">
+                    <label for="speed">Flight speed</label>
+                </div>
+                <select id="speed">
+                    <option value="slow">Slow</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="fast">Fast</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="collection-section">
+            <div class="collection-heading">
+                <div>
+                    <h2>Butterfly collection</h2>
+                    <p>Choose which designs can appear.</p>
+                </div>
+                <span id="selectedCount" class="selected-count" aria-live="polite">Loading...</span>
+            </div>
+
+            <div class="collection-actions">
+                <button type="button" id="selectAll" class="text-button">Select all</button>
+                <button type="button" id="resetSelection" class="text-button">Reset defaults</button>
+            </div>
+
+            <div id="butterflyGrid" class="butterfly-grid"></div>
+
+            <p id="selectionMessage" class="selection-message" aria-live="polite">
+                Randomly choose from your selected butterflies on every click.
+            </p>
+        </section>
+
+        <footer>
+            <p>Made with 💜 and JavaScript</p>
+        </footer>
+    </main>
+
+    <script src="butterflyCollection.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>

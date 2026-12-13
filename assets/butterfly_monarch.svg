@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Monarch Butterfly</title>
+  <desc>A symmetrical ornamental monarch butterfly with glowing amber wings, black veining, ember filigree cells and white pearl markings. The wings flap gently. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="upperWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd54f"/>
+      <stop offset="0.45" stop-color="#ff9d24"/>
+      <stop offset="0.8" stop-color="#f06a14"/>
+      <stop offset="1" stop-color="#cc3a10"/>
+    </linearGradient>
+
+    <linearGradient id="lowerWing" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#ffc23a"/>
+      <stop offset="0.45" stop-color="#ff8a1c"/>
+      <stop offset="1" stop-color="#d9400f"/>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6dc"/>
+      <stop offset="0.5" stop-color="#ffc870"/>
+      <stop offset="1" stop-color="#ff8f52"/>
+    </linearGradient>
+
+    <radialGradient id="cell" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffb22e"/>
+      <stop offset="0.6" stop-color="#e0661a"/>
+      <stop offset="1" stop-color="#8a2a0e"/>
+    </radialGradient>
+
+    <radialGradient id="emberCell" cx="45%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#fff0a8"/>
+      <stop offset="0.5" stop-color="#ffa020"/>
+      <stop offset="1" stop-color="#c4421a"/>
+    </radialGradient>
+
+    <radialGradient id="darkCell" cx="45%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#5a2a12"/>
+      <stop offset="1" stop-color="#1c0f08"/>
+    </radialGradient>
+
+    <radialGradient id="pearlG" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#fff1c8"/>
+      <stop offset="1" stop-color="#e2b060"/>
+    </radialGradient>
+
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a5240"/>
+      <stop offset="0.35" stop-color="#2a1609"/>
+      <stop offset="0.7" stop-color="#150a05"/>
+      <stop offset="1" stop-color="#4a3322"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Wing ornaments -->
+    <g id="pearl">
+      <circle r="10" fill="#1c0f08" stroke="#ffd98a" stroke-width="2"/>
+      <circle r="6.6" fill="url(#pearlG)"/>
+      <circle r="2.3" cx="-2" cy="-2" fill="#ffffff" opacity="0.9"/>
+    </g>
+
+    <g id="pearlSm">
+      <circle r="7" fill="#1c0f08" stroke="#ffd98a" stroke-width="1.6"/>
+      <circle r="4.4" fill="url(#pearlG)"/>
+      <circle r="1.5" cx="-1.4" cy="-1.4" fill="#ffffff" opacity="0.9"/>
+    </g>
+
+    <!-- Wing outlines -->
+    <path id="uShape" d="M300,254 C260,206 188,128 108,70 C68,44 30,48 24,84 C18,130 48,198 92,242 C138,284 228,290 300,266 Z"/>
+    <path id="lShape" d="M300,278 C236,284 156,296 118,334 C92,366 104,410 142,436 C190,466 250,470 288,430 C304,400 304,340 300,300 Z"/>
+
+    <clipPath id="clipU"><use href="#uShape"/></clipPath>
+    <clipPath id="clipL"><use href="#lShape"/></clipPath>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <!-- Upper wing -->
+      <use href="#uShape" fill="url(#upperWing)"/>
+      <g clip-path="url(#clipU)">
+        <path d="M300,258 C250,208 180,134 110,84 C150,150 220,220 300,262 Z" fill="#fff4b8" opacity="0.28"/>
+
+        <!-- Filigree cells -->
+        <path d="M270,236 C225,205 160,150 112,112 C92,98 70,104 70,125 C72,160 100,205 136,230 C172,254 235,254 270,240 Z"
+              fill="url(#cell)" stroke="#ffe08a" stroke-width="2"/>
+        <path d="M118,128 C140,118 175,150 205,180 C185,185 150,170 130,155 C118,146 112,136 118,128 Z"
+              fill="url(#emberCell)" stroke="#fff0b8" stroke-width="1.5" opacity="0.95"/>
+        <path d="M150,205 C180,190 225,205 255,232 C215,242 175,232 150,205 Z"
+              fill="url(#emberCell)" stroke="#fff0b8" stroke-width="1.5" opacity="0.9"/>
+        <path d="M95,150 C110,170 130,198 150,215 C120,222 98,200 92,175 C90,164 91,156 95,150 Z"
+              fill="url(#darkCell)" stroke="#ffcf7a" stroke-width="1.5" opacity="0.92"/>
+        <path d="M178,146 C200,138 232,158 248,186 C224,182 196,172 178,146 Z"
+              fill="url(#darkCell)" stroke="#ffcf7a" stroke-width="1.3" opacity="0.88"/>
+
+        <!-- Black veins -->
+        <g fill="none" stroke="#1c0f08" stroke-width="4.6" stroke-linecap="round">
+          <path d="M298,260 C252,226 172,168 98,96"/>
+          <path d="M298,264 C240,248 156,216 70,160"/>
+          <path d="M298,267 C230,268 148,256 98,222"/>
+          <path d="M298,257 C262,208 204,146 150,84"/>
+          <path d="M200,196 C176,190 150,196 128,214"/>
+          <path d="M170,150 C150,148 130,156 116,172"/>
+          <path d="M232,226 C206,230 180,240 160,252"/>
+          <path d="M126,128 C100,126 80,134 66,150"/>
+        </g>
+        <g fill="none" stroke="#ffe3a0" stroke-width="1.2" stroke-linecap="round" opacity="0.7">
+          <path d="M296,255 C250,221 170,163 96,91"/>
+          <path d="M296,259 C238,243 154,211 68,155"/>
+          <path d="M296,262 C228,263 146,251 96,217"/>
+          <path d="M296,252 C260,203 202,141 148,79"/>
+        </g>
+
+        <!-- Black margin band and apical patch -->
+        <use href="#uShape" fill="none" stroke="#1c0f08" stroke-width="16"/>
+        <path d="M24,84 C26,58 62,48 112,80 C86,84 64,100 52,130 C36,120 24,104 24,84 Z" fill="#1c0f08"/>
+        <g fill="#fff6dc">
+          <circle cx="46" cy="100" r="3"/><circle cx="62" cy="92" r="2.6"/>
+          <circle cx="78" cy="86" r="2.6"/><circle cx="94" cy="86" r="2.2"/>
+          <circle cx="58" cy="112" r="2.6"/><circle cx="74" cy="104" r="2.2"/>
+        </g>
+      </g>
+      <use href="#uShape" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linejoin="round"/>
+
+      <!-- Inner rim -->
+      <path d="M291,256 C254,214 190,142 112,86 C80,64 50,66 45,92 C40,130 68,188 106,228 C146,266 224,276 291,258 Z"
+            fill="none" stroke="#ffe3a0" stroke-width="1.2" opacity="0.55"/>
+
+      <!-- Marginal pearls -->
+      <g fill="#fff6dc">
+        <circle cx="254" cy="216" r="3.2"/><circle cx="208" cy="166" r="2.4"/>
+        <circle cx="158" cy="121" r="3.2"/><circle cx="114" cy="82" r="2.4"/>
+        <circle cx="32" cy="90" r="3.2"/><circle cx="34" cy="122" r="2.4"/>
+        <circle cx="46" cy="162" r="3.2"/><circle cx="70" cy="201" r="2.4"/>
+        <circle cx="97" cy="236" r="3.2"/><circle cx="133" cy="260" r="2.4"/>
+        <circle cx="186" cy="271" r="3.2"/><circle cx="244" cy="270" r="2.4"/>
+      </g>
+
+      <!-- Upper ornaments -->
+      <use href="#pearl" x="68" y="76"/>
+      <use href="#pearl" x="100" y="182"/>
+      <use href="#pearlSm" x="132" y="160"/>
+      <use href="#pearlSm" x="150" y="238"/>
+      <use href="#pearlSm" x="214" y="230"/>
+      <use href="#pearlSm" x="196" y="164"/>
+
+      <!-- Lower wing -->
+      <use href="#lShape" fill="url(#lowerWing)"/>
+      <g clip-path="url(#clipL)">
+        <path d="M300,284 C240,292 170,312 128,346 C170,336 240,320 300,310 Z" fill="#fff4b8" opacity="0.25"/>
+
+        <!-- Lower cells -->
+        <path d="M285,300 C245,300 185,318 160,348 C150,372 172,392 205,396 C245,398 285,370 292,330 Z"
+              fill="url(#cell)" stroke="#ffe08a" stroke-width="2"/>
+        <path d="M270,318 C240,318 196,332 182,352 C180,368 200,376 228,374 C256,370 276,350 278,326 Z"
+              fill="url(#emberCell)" stroke="#fff0b8" stroke-width="2"/>
+        <path d="M258,330 C238,332 214,342 206,354 C212,360 230,360 246,352 C256,346 260,338 258,330 Z"
+              fill="#fff6c8" opacity="0.6"/>
+        <path d="M276,404 C262,430 232,446 196,440 C176,436 160,426 150,412 C190,420 240,416 276,404 Z"
+              fill="url(#emberCell)" stroke="#fff0b8" stroke-width="1.6" opacity="0.92"/>
+        <path d="M128,350 C140,334 160,330 176,336 C168,352 152,372 146,392 C132,382 122,366 128,350 Z"
+              fill="url(#darkCell)" stroke="#ffcf7a" stroke-width="1.5" opacity="0.92"/>
+
+        <!-- Black veins -->
+        <g fill="none" stroke="#1c0f08" stroke-width="4.4" stroke-linecap="round">
+          <path d="M298,290 C240,304 180,326 132,352"/>
+          <path d="M298,306 C250,340 206,380 170,420"/>
+          <path d="M298,326 C268,370 240,410 216,448"/>
+          <path d="M298,282 C240,290 190,304 150,324"/>
+          <path d="M240,330 C216,350 196,372 186,396"/>
+        </g>
+        <g fill="none" stroke="#ffe3a0" stroke-width="1.2" stroke-linecap="round" opacity="0.7">
+          <path d="M296,286 C238,300 178,322 130,348"/>
+          <path d="M296,302 C248,336 204,376 168,416"/>
+          <path d="M296,322 C266,366 238,406 214,444"/>
+        </g>
+
+        <use href="#lShape" fill="none" stroke="#1c0f08" stroke-width="16"/>
+      </g>
+      <use href="#lShape" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linejoin="round"/>
+
+      <path d="M292,288 C240,298 170,312 132,344 C114,370 124,402 152,420 C194,448 250,452 282,418"
+            fill="none" stroke="#ffe3a0" stroke-width="1.2" opacity="0.55"/>
+
+      <!-- Marginal pearls -->
+      <g fill="#fff6dc">
+        <circle cx="250" cy="292" r="3.2"/><circle cx="200" cy="304" r="2.4"/>
+        <circle cx="158" cy="316" r="3.2"/><circle cx="127" cy="338" r="2.4"/>
+        <circle cx="114" cy="360" r="3.2"/><circle cx="115" cy="387" r="2.4"/>
+        <circle cx="127" cy="412" r="3.2"/><circle cx="180" cy="445" r="2.4"/>
+        <circle cx="219" cy="451" r="3.2"/><circle cx="255" cy="444" r="2.4"/>
+        <circle cx="282" cy="422" r="3.2"/>
+      </g>
+
+      <!-- Lower ornaments -->
+      <use href="#pearl" x="136" y="372"/>
+      <use href="#pearlSm" x="152" y="404"/>
+      <use href="#pearlSm" x="188" y="428"/>
+      <use href="#pearlSm" x="224" y="434"/>
+      <use href="#pearlSm" x="258" y="420"/>
+      <use href="#pearlSm" x="160" y="336"/>
+    </g>
+
+    <!-- Wing animation -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Antennae -->
+  <g fill="none" stroke="#1c0f08" stroke-width="3.8" stroke-linecap="round">
+    <path d="M309,228 C300,170 255,110 222,78"/>
+    <path d="M321,228 C330,170 375,110 408,78"/>
+  </g>
+  <g fill="none" stroke="url(#rim)" stroke-width="1.3" stroke-linecap="round" opacity="0.9" filter="url(#softGlow)">
+    <path d="M311,226 C303,172 262,116 232,86"/>
+    <path d="M319,226 C327,172 368,116 398,86"/>
+    <path d="M254,108 C240,98 232,92 224,80"/>
+    <path d="M376,108 C390,98 398,92 406,80"/>
+  </g>
+  <circle cx="221" cy="77" r="6" fill="#1c0f08" stroke="#ffc870" stroke-width="1.6"/>
+  <circle cx="409" cy="77" r="6" fill="#1c0f08" stroke="#ffc870" stroke-width="1.6"/>
+
+  <!-- Body -->
+  <g filter="url(#softGlow)">
+    <circle cx="315" cy="238" r="13" fill="url(#bodyGrad)" stroke="#ffc870" stroke-width="2"/>
+    <circle cx="311" cy="233" r="3.6" fill="#fff" opacity="0.75"/>
+
+    <path d="M315,254 C296,260 294,290 300,312 C304,326 326,326 330,312 C336,290 334,260 315,254 Z"
+          fill="url(#bodyGrad)" stroke="#ffc870" stroke-width="2.2"/>
+    <ellipse cx="311" cy="278" rx="4" ry="14" fill="#fff" opacity="0.25"/>
+
+    <path d="M315,322 C298,334 296,372 305,402 C309,414 321,414 325,402 C334,372 332,334 315,322 Z"
+          fill="url(#bodyGrad)" stroke="#ffc870" stroke-width="2.2"/>
+
+    <g stroke="#ffd98a" stroke-width="1.2" opacity="0.7" fill="none">
+      <path d="M302,345 Q315,352 328,345"/>
+      <path d="M301,362 Q315,369 329,362"/>
+      <path d="M302,380 Q315,387 328,380"/>
+    </g>
+
+    <g fill="#fff6dc">
+      <circle cx="308" cy="268" r="2"/><circle cx="322" cy="268" r="2"/>
+      <circle cx="306" cy="288" r="2"/><circle cx="324" cy="288" r="2"/>
+      <circle cx="308" cy="340" r="1.8"/><circle cx="322" cy="340" r="1.8"/>
+      <circle cx="307" cy="372" r="1.8"/><circle cx="323" cy="372" r="1.8"/>
+    </g>
+    <ellipse cx="311" cy="365" rx="3" ry="22" fill="#fff" opacity="0.18"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MGM2NDA0Mi0zOThjLTRiNWItODM5ZS0yNzQ2MDJkY2M0ZDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOtMDDBgVX4ZylYBglhvpWAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozOTc5YTQ2Yy04ZGEwLTQyMDUtYTU5Yi1jOTEwYjU2NjVmYjhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+1M8a+WQF0f4KkIRg/svDgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggwwbqyjG12lKhlMRopwlQh43U4mmgH356aICKG7QBqf2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaL+7fYdD9mzUNuIvgu63VMoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBIqjuErW4M7I8X4MYs+KIR0hYzVodayudsLK87XgEdFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTXyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYwYzY0MDQyLTM5OGMtNGI1Yi04MzllLTI3NDYwMmRjYzRkMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQyYzFhM2Y1LWZhMTQtNDFkZC1hMzM0LTAxZjIwMTgzZmQ2MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDDBurKMbXaUqGUxGinCVCHjdTiaaAffnpogIobtAGp/aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggF7L9vgkZByybqkR60Q7/iMMwQN3P9mOi+sVGEWiJX4OiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggQqkn2+YkxgsIfyyuDnupqNIBorN0ScpR/YtLi7eZyux0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLb1VbIT6EAH1+mddN+gvLjC/ljzVE5pJ5Qh01A+6+AGBgODP+G0fwqmcEM+AqusN+l9ybD+4xxgvNmTEAnvKNQ=</c2pa:manifest></metadata></svg>

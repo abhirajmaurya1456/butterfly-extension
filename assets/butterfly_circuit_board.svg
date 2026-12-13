@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Circuit Board Butterfly</title>
+  <desc>A symmetrical cyber butterfly with angular translucent wings, hex-cell texture, neon circuit traces routed at 45 degree bends, via pads, hexagonal cores, root processor chips and animated data pulses running along the traces. The wings flap gently. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="upperFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3a66" stop-opacity="0.8"/>
+      <stop offset="0.6" stop-color="#0a2850" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#2a1a6a" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <linearGradient id="lowerFill" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#0b3a66" stop-opacity="0.8"/>
+      <stop offset="0.6" stop-color="#1a2a70" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#4a1a7a" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <linearGradient id="neonRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8afcff"/>
+      <stop offset="0.5" stop-color="#4a9aff"/>
+      <stop offset="1" stop-color="#ff6ae0"/>
+    </linearGradient>
+
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a8ab0"/>
+      <stop offset="0.5" stop-color="#1a3a5a"/>
+      <stop offset="1" stop-color="#0a1c30"/>
+    </linearGradient>
+
+    <radialGradient id="coreG" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#5af4ff"/>
+      <stop offset="1" stop-color="#1a5ad0"/>
+    </radialGradient>
+
+    <radialGradient id="coreM" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#ff7ae8"/>
+      <stop offset="1" stop-color="#8a1ab0"/>
+    </radialGradient>
+
+    <pattern id="hexTex" patternUnits="userSpaceOnUse" width="16" height="14">
+      <path d="M4,0 L12,0 L16,7 L12,14 L4,14 L0,7 Z" fill="none" stroke="#3cf0ff" stroke-width="0.6" opacity="0.4"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Ornaments -->
+    <g id="pad">
+      <circle r="5.6" fill="#06203a" stroke="#3cf0ff" stroke-width="1.8"/>
+      <circle r="2.2" fill="#e8ffff"/>
+    </g>
+
+    <g id="padM">
+      <circle r="5.6" fill="#06203a" stroke="#ff4ad8" stroke-width="1.8"/>
+      <circle r="2.2" fill="#ffe8fa"/>
+    </g>
+
+    <g id="via">
+      <circle r="2.8" fill="#06203a" stroke="#9afcff" stroke-width="1.2"/>
+    </g>
+
+    <g id="hexCore">
+      <polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" fill="#06203a" stroke="#3cf0ff" stroke-width="1.6"/>
+      <polygon points="0,-6 5.2,-3 5.2,3 0,6 -5.2,3 -5.2,-3" fill="url(#coreG)"/>
+      <circle r="1.6" cx="-1.4" cy="-1.6" fill="#ffffff"/>
+    </g>
+
+    <g id="hexCoreM">
+      <polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" fill="#06203a" stroke="#ff4ad8" stroke-width="1.6"/>
+      <polygon points="0,-6 5.2,-3 5.2,3 0,6 -5.2,3 -5.2,-3" fill="url(#coreM)"/>
+      <circle r="1.6" cx="-1.4" cy="-1.6" fill="#ffffff"/>
+    </g>
+
+    <g id="chip">
+      <g stroke="#9afcff" stroke-width="1.2">
+        <path d="M280,254 L284,254 M280,259 L284,259 M280,264 L284,264"/>
+        <path d="M290,246 L290,250 M295,246 L295,250"/>
+        <path d="M290,268 L290,272 M295,268 L295,272"/>
+      </g>
+      <rect x="284" y="250" width="16" height="18" rx="2" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.6"/>
+      <rect x="288" y="255" width="8" height="8" rx="1" fill="url(#coreG)"/>
+    </g>
+
+    <g id="chipL">
+      <g stroke="#9afcff" stroke-width="1.2">
+        <path d="M280,290 L284,290 M280,296 L284,296 M280,302 L284,302"/>
+        <path d="M290,278 L290,282 M295,278 L295,282"/>
+      </g>
+      <rect x="284" y="282" width="16" height="24" rx="2" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.6"/>
+      <rect x="288" y="288" width="8" height="12" rx="1" fill="url(#coreM)"/>
+    </g>
+
+    <!-- Angular wing outlines -->
+    <polygon id="uShape" points="300,254 250,206 190,140 120,78 70,50 36,60 28,100 44,160 84,214 140,254 220,272 300,266"/>
+    <polygon id="lShape" points="300,280 240,288 176,304 130,336 114,380 132,420 176,446 232,444 276,418 298,376 300,330"/>
+
+    <clipPath id="clipU"><use href="#uShape"/></clipPath>
+    <clipPath id="clipL"><use href="#lShape"/></clipPath>
+
+    <!-- Circuit traces (45 degree routing) -->
+    <g id="uCy" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M286,254 L270,238 L256,238 L238,220 L218,220 L196,198 L168,198 L144,174 L118,174 L98,154"/>
+      <path d="M286,258 L258,258 L240,240 L216,240 L194,218 L166,218 L142,196 L114,196 L94,176 L70,176"/>
+      <path d="M218,220 L218,200 L196,178 L172,178 L150,156 L126,156 L104,134 L80,134"/>
+    </g>
+    <g id="uMg" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M286,262 L240,262 L226,248 L204,248 L184,228 L150,228 L126,204 L100,204 L84,188"/>
+      <path d="M150,156 L150,134 L132,116 L108,116 L92,100 L66,100"/>
+    </g>
+    <g id="lCy" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M286,292 L272,306 L246,306 L226,326 L198,326 L176,348 L150,348 L134,366"/>
+      <path d="M290,308 L290,330 L270,350 L246,350 L226,370 L200,370 L180,390 L158,390 L144,404"/>
+    </g>
+    <g id="lMg" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M270,350 L270,374 L252,392 L230,392 L212,410 L190,410 L170,428"/>
+      <path d="M176,348 L176,370 L156,370"/>
+    </g>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <!-- Upper wing -->
+      <use href="#uShape" fill="url(#upperFill)"/>
+      <use href="#uShape" fill="url(#hexTex)"/>
+      <g clip-path="url(#clipU)">
+        <use href="#uShape" fill="none" stroke="#3cf0ff" stroke-width="12" opacity="0.28"/>
+        <path d="M300,258 L250,210 L190,144 L120,82 L90,66 L150,150 L220,230 L300,264 Z" fill="#ffffff" opacity="0.06"/>
+      </g>
+      <use href="#uCy" stroke="#3cf0ff" stroke-width="2.2"/>
+      <use href="#uMg" stroke="#ff4ad8" stroke-width="2.2"/>
+      <use href="#uCy" class="pulse" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="7 70"/>
+      <use href="#uMg" class="pulse2" stroke="#ffe0fa" stroke-width="2.6" stroke-dasharray="7 70"/>
+      <use href="#uShape" fill="none" stroke="url(#neonRim)" stroke-width="3" stroke-linejoin="bevel"/>
+
+      <!-- Notches along the rim -->
+      <g fill="none" stroke="#8afcff" stroke-width="1.4" opacity="0.8">
+        <path d="M262,218 L254,226"/><path d="M222,176 L212,184"/>
+        <path d="M156,108 L146,118"/><path d="M96,64 L90,74"/>
+        <path d="M34,80 L44,82"/><path d="M36,130 L46,130"/>
+        <path d="M60,188 L70,184"/><path d="M110,236 L116,228"/>
+        <path d="M180,264 L182,254"/><path d="M250,270 L250,260"/>
+      </g>
+
+      <!-- Upper ornaments -->
+      <use href="#chip"/>
+      <use href="#hexCore" x="176" y="246"/>
+      <use href="#pad" x="98" y="154"/><use href="#pad" x="70" y="176"/>
+      <use href="#pad" x="80" y="134"/><use href="#padM" x="84" y="188"/>
+      <use href="#padM" x="66" y="100"/>
+      <use href="#via" x="238" y="220"/><use href="#via" x="196" y="198"/>
+      <use href="#via" x="144" y="174"/><use href="#via" x="216" y="240"/>
+      <use href="#via" x="166" y="218"/><use href="#via" x="114" y="196"/>
+      <use href="#via" x="204" y="248"/><use href="#via" x="150" y="228"/>
+      <use href="#via" x="172" y="178"/><use href="#via" x="126" y="156"/>
+      <use href="#via" x="108" y="116"/>
+
+      <!-- Lower wing -->
+      <use href="#lShape" fill="url(#lowerFill)"/>
+      <use href="#lShape" fill="url(#hexTex)"/>
+      <g clip-path="url(#clipL)">
+        <use href="#lShape" fill="none" stroke="#3cf0ff" stroke-width="12" opacity="0.28"/>
+        <path d="M300,284 L240,292 L176,308 L134,338 L190,326 L250,310 L300,306 Z" fill="#ffffff" opacity="0.06"/>
+      </g>
+      <use href="#lCy" stroke="#3cf0ff" stroke-width="2.2"/>
+      <use href="#lMg" stroke="#ff4ad8" stroke-width="2.2"/>
+      <use href="#lCy" class="pulse" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="7 70"/>
+      <use href="#lMg" class="pulse2" stroke="#ffe0fa" stroke-width="2.6" stroke-dasharray="7 70"/>
+      <use href="#lShape" fill="none" stroke="url(#neonRim)" stroke-width="3" stroke-linejoin="bevel"/>
+
+      <g fill="none" stroke="#8afcff" stroke-width="1.4" opacity="0.8">
+        <path d="M268,284 L266,294"/><path d="M208,296 L204,306"/>
+        <path d="M152,318 L160,324"/><path d="M122,358 L132,360"/>
+        <path d="M122,400 L132,396"/><path d="M152,434 L158,426"/>
+        <path d="M204,446 L204,436"/><path d="M254,432 L248,424"/>
+        <path d="M288,398 L278,394"/>
+      </g>
+
+      <use href="#chipL"/>
+      <use href="#hexCore" x="214" y="386"/>
+      <use href="#hexCoreM" x="262" y="326"/>
+      <use href="#pad" x="134" y="366"/><use href="#pad" x="144" y="404"/>
+      <use href="#padM" x="170" y="428"/><use href="#padM" x="156" y="370"/>
+      <use href="#via" x="246" y="306"/><use href="#via" x="198" y="326"/>
+      <use href="#via" x="150" y="348"/><use href="#via" x="270" y="350"/>
+      <use href="#via" x="226" y="370"/><use href="#via" x="180" y="390"/>
+      <use href="#via" x="252" y="392"/><use href="#via" x="212" y="410"/>
+      <use href="#via" x="176" y="370"/>
+    </g>
+
+    <!-- Wing animation and data pulses -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      .pulse {
+        animation: pulse-run 2.6s linear infinite;
+      }
+
+      .pulse2 {
+        animation: pulse-run 2.6s linear infinite;
+        animation-delay: -1.3s;
+      }
+
+      @keyframes pulse-run {
+        to { stroke-dashoffset: -77; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+
+        .pulse, .pulse2 {
+          animation: none;
+          opacity: 0;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Circuit antennae -->
+  <g fill="none" stroke="url(#neonRim)" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M309,226 L296,200 L296,170 L272,140 L272,112"/>
+    <path d="M321,226 L334,200 L334,170 L358,140 L358,112"/>
+  </g>
+  <g fill="#06203a" stroke="#3cf0ff" stroke-width="1.6">
+    <rect x="266" y="104" width="12" height="12" rx="2"/>
+    <rect x="352" y="104" width="12" height="12" rx="2"/>
+  </g>
+  <g fill="#e8ffff">
+    <rect x="270" y="108" width="4" height="4"/>
+    <rect x="356" y="108" width="4" height="4"/>
+  </g>
+  <g fill="#06203a" stroke="#ff4ad8" stroke-width="1.4">
+    <circle cx="296" cy="170" r="3.6"/><circle cx="334" cy="170" r="3.6"/>
+  </g>
+
+  <!-- Robotic body -->
+  <g filter="url(#softGlow)">
+    <polygon points="315,225 326,231.5 326,244.5 315,251 304,244.5 304,231.5" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.8"/>
+    <circle cx="310" cy="238" r="2.8" fill="#5af4ff"/>
+    <circle cx="320" cy="238" r="2.8" fill="#5af4ff"/>
+    <circle cx="309.4" cy="237.2" r="0.9" fill="#ffffff"/>
+    <circle cx="319.4" cy="237.2" r="0.9" fill="#ffffff"/>
+
+    <rect x="302" y="256" width="26" height="56" rx="8" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.8"/>
+    <g fill="none" stroke="#5af4ff" stroke-width="1.2" opacity="0.9">
+      <path d="M308,264 L308,276 L314,282 L314,296"/>
+      <path d="M322,264 L322,274 L316,280"/>
+      <path d="M308,302 L314,306 L322,300"/>
+    </g>
+    <rect x="311" y="284" width="8" height="8" rx="1" fill="url(#coreM)"/>
+
+    <rect x="304" y="318" width="22" height="14" rx="4" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.6"/>
+    <rect x="306" y="336" width="18" height="14" rx="4" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.6"/>
+    <rect x="308" y="354" width="14" height="14" rx="4" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.6"/>
+    <rect x="310" y="372" width="10" height="14" rx="4" fill="url(#metal)" stroke="#3cf0ff" stroke-width="1.6"/>
+    <rect x="312" y="390" width="6" height="12" rx="3" fill="url(#metal)" stroke="#ff4ad8" stroke-width="1.4"/>
+    <g fill="#5af4ff">
+      <circle cx="315" cy="325" r="1.8"/><circle cx="315" cy="343" r="1.8"/>
+      <circle cx="315" cy="361" r="1.8"/><circle cx="315" cy="379" r="1.6"/>
+    </g>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3YjE4MThlMy01ZmIzLTQ4ZTAtODYzOS01ZWE0NTZmOTIzNWMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPgQR2C8FAa4QvIYUZtM6k0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjNDc0YWUyOC02NTljLTRlZmUtOTBhMC01OWI4YmZiY2IwZTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo0qhvACT+VfzR+s6ncGXitAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggf+yJvnkF6IIWviWfpGCJAsKvh4oMV7xZ5gyuAyCeP/OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA1GkEYUFQCdJJAqOVT3f/8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIExxJEjNqnr64k/0sY42ZmR7Gus9X/0Va5Bm8lSeUBGzZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTb/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjdiMTgxOGUzLTVmYjMtNDhlMC04NjM5LTVlYTQ1NmY5MjM1Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNlZjM5OWJiLTE2NDItNGUwMi04NmM1LTY0ODUzMDc1NzBjZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB/7Im+eQXogha+JZ+kYIkCwq+HigxXvFnmDK4DIJ4/86JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQHZ/1RMGaG3SHe2ADrkB1OPzxvS67UZoXtF7k6eVB3+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqkI89J7qatB6/ieHko96psnWjWzeNr7ooB9ZhfP5QIV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE51YMQ2mxl+4B82ZuWbNqvlp04df0xWO45pc9GKnsfNITV2V/EzVtqje0Kay7TQWPHpmdveR6gSFSj9iVeRSRI=</c2pa:manifest></metadata></svg>

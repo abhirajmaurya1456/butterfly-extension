@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Neon Circuit Butterfly</title>
+  <desc>A symmetrical cybernetic butterfly with steel-rimmed dark wings, dense orange, blue and green circuit-trace bundles, glowing square processor chips at the wing roots, an integrated-circuit panel, resistors, via rings, scalloped hindwings with long tails ending in orange orbs, a segmented metallic body and dotted antennae. Data pulses travel along the traces and the wings flap gently. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="wingFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14405e" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#0c2a44" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0a1c30" stop-opacity="0.94"/>
+    </linearGradient>
+
+    <linearGradient id="rimSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef6fc"/>
+      <stop offset="0.5" stop-color="#8aa4bc"/>
+      <stop offset="1" stop-color="#c8d8e8"/>
+    </linearGradient>
+
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a1626"/>
+      <stop offset="0.35" stop-color="#6a8aa8"/>
+      <stop offset="0.55" stop-color="#2a4666"/>
+      <stop offset="1" stop-color="#08121f"/>
+    </linearGradient>
+
+    <linearGradient id="panelG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a7a88"/>
+      <stop offset="1" stop-color="#34424e"/>
+    </linearGradient>
+
+    <radialGradient id="coreG" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#6af4ff"/>
+      <stop offset="1" stop-color="#1a8aff"/>
+    </radialGradient>
+
+    <radialGradient id="orbG" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#fff0c0"/>
+      <stop offset="0.45" stop-color="#ff9a30"/>
+      <stop offset="1" stop-color="#d04a00"/>
+    </radialGradient>
+
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M0,4 L4,0" stroke="#aac0d0" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Ornaments -->
+    <g id="viaG"><circle r="3.4" fill="#06141f" stroke="#2aff5a" stroke-width="1.5"/></g>
+    <g id="viaB"><circle r="2.8" fill="#06141f" stroke="#2a9cff" stroke-width="1.3"/></g>
+    <g id="viaO"><circle r="3.4" fill="#06141f" stroke="#ff8a1a" stroke-width="1.5"/></g>
+
+    <g id="res">
+      <path d="M-12,0 L-8,0 M8,0 L12,0" stroke="#aab8c4" stroke-width="1"/>
+      <rect x="-8" y="-2.8" width="16" height="5.6" rx="2.4" fill="#c8a468" stroke="#6a4a20" stroke-width="0.6"/>
+      <rect x="-4" y="-2.8" width="1.6" height="5.6" fill="#2a6aff"/>
+      <rect x="-1" y="-2.8" width="1.6" height="5.6" fill="#ff7a1a"/>
+      <rect x="2" y="-2.8" width="1.6" height="5.6" fill="#1a1a1a"/>
+    </g>
+
+    <g id="chip">
+      <g fill="none" stroke="#ff9a30">
+        <path d="M224,254.5 H270" stroke-width="5" stroke-dasharray="2.2 2.4"/>
+        <path d="M224,321.5 H270" stroke-width="5" stroke-dasharray="2.2 2.4"/>
+        <path d="M216.5,262 V316" stroke-width="5" stroke-dasharray="2.2 3.2"/>
+        <path d="M275.5,262 V316" stroke-width="5" stroke-dasharray="2.2 3.2"/>
+      </g>
+      <rect x="219" y="257" width="54" height="62" rx="3" fill="#0c1a28" stroke="#8aaac8" stroke-width="2"/>
+      <rect x="224" y="262" width="44" height="52" rx="2" fill="none" stroke="#3a5a78" stroke-width="1"/>
+      <rect x="226" y="268" width="40" height="40" rx="4" fill="url(#coreG)"/>
+      <rect x="226" y="268" width="40" height="40" rx="4" fill="none" stroke="#e8ffff" stroke-width="1.6"/>
+      <circle cx="236" cy="277" r="3.2" fill="#ffffff" opacity="0.85"/>
+    </g>
+
+    <!-- Single wing outline: forewing and scalloped hindwing with tail -->
+    <path id="wingShape" d="M298.3,236 C265.6,171.4 174.4,87.8 64.2,55.1 C41.4,47.5 27.7,61.2 27.7,84 C27.7,137.2 33.8,198 68,258.8 C85.5,289.2 87,315.8 77.9,342.4 C71.8,351.5 74.8,366.7 79.4,376.6 C73.3,386.5 80.9,403.2 87,414.6 C81.7,426 93.1,447.3 100.7,458 C96.9,470.1 114.4,485.3 126.5,494.4 C125,511.1 111.3,541.5 108.3,561.3 C106.8,574.2 122,576.5 123.5,562.8 C126.5,543.8 144,513.4 163,494.4 C201,456.4 261.8,395.6 293.7,334.8 C299.8,312 302.1,266.4 298.3,236 Z"/>
+
+    <clipPath id="clipW"><use href="#wingShape"/></clipPath>
+
+    <!-- Trace paths -->
+    <path id="oH" d="M218,266 L192,266 L176,256 L112,256"/>
+    <path id="oU" d="M264,257 L264,238 L242,216 L242,196"/>
+    <path id="oD" d="M264,319 L264,338 L244,358 L244,386 L224,406 L224,420"/>
+    <path id="oR" d="M273,262 L296,262"/>
+    <path id="bU" d="M216,257 L216,242 L194,220 L194,190 L172,168 L172,146"/>
+    <path id="bD" d="M212,320 L212,336 L190,358 L190,386 L168,408 L168,424"/>
+    <path id="gU" d="M74,110 L120,110 L140,130 L176,130 L196,150 L196,176 L208,188"/>
+    <path id="gU2" d="M52,204 L88,204 L108,224 L150,224"/>
+    <path id="gD" d="M168,336 L148,356 L126,356 L108,374 L108,398 L100,406"/>
+
+    <!-- Trace bundles (parallel copies) -->
+    <g id="oHbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#oH"/><use href="#oH" transform="translate(0,4.6)"/><use href="#oH" transform="translate(0,9.2)"/>
+      <use href="#oH" transform="translate(0,13.8)"/><use href="#oH" transform="translate(0,18.4)"/>
+      <use href="#oH" transform="translate(0,23)"/><use href="#oH" transform="translate(0,27.6)"/>
+      <use href="#oH" transform="translate(0,32.2)"/><use href="#oH" transform="translate(0,36.8)"/>
+      <use href="#oH" transform="translate(0,41.4)"/>
+    </g>
+    <g id="oUbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#oU"/><use href="#oU" transform="translate(-4.6,0)"/><use href="#oU" transform="translate(-9.2,0)"/>
+      <use href="#oU" transform="translate(-13.8,0)"/><use href="#oU" transform="translate(-18.4,0)"/>
+      <use href="#oU" transform="translate(-23,0)"/><use href="#oU" transform="translate(-27.6,0)"/>
+      <use href="#oU" transform="translate(-32.2,0)"/><use href="#oU" transform="translate(-36.8,0)"/>
+    </g>
+    <g id="oDbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#oD"/><use href="#oD" transform="translate(-4.6,0)"/><use href="#oD" transform="translate(-9.2,0)"/>
+      <use href="#oD" transform="translate(-13.8,0)"/><use href="#oD" transform="translate(-18.4,0)"/>
+      <use href="#oD" transform="translate(-23,0)"/><use href="#oD" transform="translate(-27.6,0)"/>
+      <use href="#oD" transform="translate(-32.2,0)"/><use href="#oD" transform="translate(-36.8,0)"/>
+    </g>
+    <g id="oRbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#oR"/><use href="#oR" transform="translate(0,5.4)"/><use href="#oR" transform="translate(0,10.8)"/>
+      <use href="#oR" transform="translate(0,16.2)"/><use href="#oR" transform="translate(0,21.6)"/>
+      <use href="#oR" transform="translate(0,27)"/><use href="#oR" transform="translate(0,32.4)"/>
+      <use href="#oR" transform="translate(0,37.8)"/><use href="#oR" transform="translate(0,43.2)"/>
+    </g>
+    <g id="bUbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#bU"/><use href="#bU" transform="translate(-4.6,0)"/><use href="#bU" transform="translate(-9.2,0)"/>
+      <use href="#bU" transform="translate(-13.8,0)"/><use href="#bU" transform="translate(-18.4,0)"/>
+      <use href="#bU" transform="translate(-23,0)"/><use href="#bU" transform="translate(-27.6,0)"/>
+    </g>
+    <g id="bDbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#bD"/><use href="#bD" transform="translate(-4.6,0)"/><use href="#bD" transform="translate(-9.2,0)"/>
+      <use href="#bD" transform="translate(-13.8,0)"/><use href="#bD" transform="translate(-18.4,0)"/>
+      <use href="#bD" transform="translate(-23,0)"/><use href="#bD" transform="translate(-27.6,0)"/>
+    </g>
+    <g id="gUbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#gU"/><use href="#gU" transform="translate(-4,8)"/><use href="#gU" transform="translate(-8,16)"/>
+      <use href="#gU" transform="translate(-12,24)"/><use href="#gU" transform="translate(-16,32)"/>
+      <use href="#gU" transform="translate(-20,40)"/>
+    </g>
+    <g id="gU2bus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#gU2"/><use href="#gU2" transform="translate(0,8)"/>
+      <use href="#gU2" transform="translate(0,16)"/><use href="#gU2" transform="translate(0,24)"/>
+    </g>
+    <g id="gDbus" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#gD"/><use href="#gD" transform="translate(-4,0)"/>
+      <use href="#gD" transform="translate(-8,0)"/><use href="#gD" transform="translate(-12,0)"/>
+    </g>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <use href="#wingShape" fill="url(#wingFill)"/>
+
+      <g clip-path="url(#clipW)">
+        <!-- Steel inner band -->
+        <use href="#wingShape" fill="none" stroke="#8aa4bc" stroke-width="14" opacity="0.35"/>
+
+        <!-- Dotted via rows following the wing edge -->
+        <use href="#wingShape" transform="matrix(0.93 0 0 0.93 11.9 20.3)" fill="none" stroke="#9ab4c8" stroke-width="3" stroke-dasharray="0.1 8.5" stroke-linecap="round" opacity="0.9"/>
+        <use href="#wingShape" transform="matrix(0.89 0 0 0.89 18.7 31.9)" fill="none" stroke="#ff8a1a" stroke-width="2.4" stroke-dasharray="0.1 22" stroke-linecap="round" opacity="0.9"/>
+
+        <!-- Integrated-circuit panel near the leading edge -->
+        <polygon points="158,108 190,126 216,146 238,168 226,190 196,170 168,150 146,128" fill="url(#panelG)" stroke="#8a9aaa" stroke-width="1.2"/>
+        <polygon points="158,108 190,126 216,146 238,168 226,190 196,170 168,150 146,128" fill="url(#hatch)"/>
+        <g transform="translate(186 146) rotate(35)">
+          <g fill="none" stroke="#b8c8d6">
+            <path d="M-8,-10.5 H8 M-8,10.5 H8" stroke-width="4" stroke-dasharray="1.6 1.8"/>
+            <path d="M-10.5,-8 V8 M10.5,-8 V8" stroke-width="4" stroke-dasharray="1.6 1.8"/>
+          </g>
+          <rect x="-8" y="-8" width="16" height="16" rx="1.5" fill="#0c1620" stroke="#9ab0c0" stroke-width="1.2"/>
+          <circle cx="-4" cy="-4" r="1.2" fill="#9ab0c0"/>
+        </g>
+
+        <!-- Trace bundles -->
+        <use href="#gUbus" stroke="#2aff5a" stroke-width="1.5"/>
+        <use href="#gU2bus" stroke="#2aff5a" stroke-width="1.5"/>
+        <use href="#gDbus" stroke="#2aff5a" stroke-width="1.5"/>
+        <use href="#bUbus" stroke="#2a9cff" stroke-width="1.5"/>
+        <use href="#bDbus" stroke="#2a9cff" stroke-width="1.5"/>
+        <use href="#oHbus" stroke="#ff8a1a" stroke-width="1.6"/>
+        <use href="#oUbus" stroke="#ff8a1a" stroke-width="1.6"/>
+        <use href="#oDbus" stroke="#ff8a1a" stroke-width="1.6"/>
+        <use href="#oRbus" stroke="#ff8a1a" stroke-width="1.6"/>
+
+        <!-- Data pulses -->
+        <use href="#oUbus" class="pulse" stroke="#fff0c8" stroke-width="1.8" stroke-dasharray="4 56"/>
+        <use href="#oDbus" class="pulse2" stroke="#fff0c8" stroke-width="1.8" stroke-dasharray="4 56"/>
+        <use href="#oHbus" class="pulse" stroke="#fff0c8" stroke-width="1.8" stroke-dasharray="4 56"/>
+        <use href="#gUbus" class="pulse2" stroke="#e0ffe8" stroke-width="1.8" stroke-dasharray="4 56"/>
+        <use href="#bDbus" class="pulse" stroke="#d8f0ff" stroke-width="1.8" stroke-dasharray="4 56"/>
+
+        <!-- Trace endpoints -->
+        <g fill="#ff9a30">
+          <circle cx="112" cy="256" r="1.6"/><circle cx="112" cy="260.6" r="1.6"/>
+          <circle cx="112" cy="265.2" r="1.6"/><circle cx="112" cy="269.8" r="1.6"/>
+          <circle cx="112" cy="274.4" r="1.6"/><circle cx="112" cy="279" r="1.6"/>
+          <circle cx="112" cy="283.6" r="1.6"/><circle cx="112" cy="288.2" r="1.6"/>
+          <circle cx="112" cy="292.8" r="1.6"/><circle cx="112" cy="297.4" r="1.6"/>
+          <circle cx="242" cy="196" r="1.6"/><circle cx="237.4" cy="196" r="1.6"/>
+          <circle cx="232.8" cy="196" r="1.6"/><circle cx="228.2" cy="196" r="1.6"/>
+          <circle cx="223.6" cy="196" r="1.6"/><circle cx="219" cy="196" r="1.6"/>
+          <circle cx="214.4" cy="196" r="1.6"/><circle cx="209.8" cy="196" r="1.6"/>
+          <circle cx="205.2" cy="196" r="1.6"/>
+          <circle cx="224" cy="420" r="1.6"/><circle cx="219.4" cy="420" r="1.6"/>
+          <circle cx="214.8" cy="420" r="1.6"/><circle cx="210.2" cy="420" r="1.6"/>
+          <circle cx="205.6" cy="420" r="1.6"/><circle cx="201" cy="420" r="1.6"/>
+          <circle cx="196.4" cy="420" r="1.6"/><circle cx="191.8" cy="420" r="1.6"/>
+          <circle cx="187.2" cy="420" r="1.6"/>
+        </g>
+        <g fill="#2a9cff">
+          <circle cx="168" cy="424" r="1.6"/><circle cx="163.4" cy="424" r="1.6"/>
+          <circle cx="158.8" cy="424" r="1.6"/><circle cx="154.2" cy="424" r="1.6"/>
+          <circle cx="149.6" cy="424" r="1.6"/><circle cx="145" cy="424" r="1.6"/>
+          <circle cx="140.4" cy="424" r="1.6"/>
+        </g>
+
+        <!-- Via rings -->
+        <use href="#viaG" x="74" y="110"/><use href="#viaG" x="70" y="118"/>
+        <use href="#viaG" x="66" y="126"/><use href="#viaG" x="62" y="134"/>
+        <use href="#viaG" x="58" y="142"/><use href="#viaG" x="54" y="150"/>
+        <use href="#viaG" x="52" y="204"/><use href="#viaG" x="52" y="212"/>
+        <use href="#viaG" x="52" y="220"/><use href="#viaG" x="52" y="228"/>
+        <use href="#viaB" x="172" y="146"/><use href="#viaB" x="167.4" y="146"/>
+        <use href="#viaB" x="162.8" y="146"/><use href="#viaB" x="158.2" y="146"/>
+        <use href="#viaB" x="153.6" y="146"/><use href="#viaB" x="149" y="146"/>
+        <use href="#viaO" x="96" y="330"/><use href="#viaO" x="136" y="472"/>
+        <use href="#viaG" x="100" y="406"/><use href="#viaG" x="96" y="406"/>
+
+        <!-- Resistors -->
+        <use href="#res" transform="translate(96 150)"/>
+        <use href="#res" transform="translate(136 178) rotate(20)"/>
+        <use href="#res" transform="translate(60 190) rotate(90)"/>
+        <use href="#res" transform="translate(140 272)"/>
+        <use href="#res" transform="translate(118 404) rotate(30)"/>
+        <use href="#res" transform="translate(146 436) rotate(-30)"/>
+        <use href="#res" transform="translate(104 450) rotate(60)"/>
+
+        <!-- Tail centre line -->
+        <path d="M142,498 C134,528 121,548 116,562" fill="none" stroke="#7a9ab8" stroke-width="1.2" opacity="0.9"/>
+
+        <!-- Processor chip -->
+        <use href="#chip"/>
+      </g>
+
+      <!-- Steel rim -->
+      <use href="#wingShape" fill="none" stroke="url(#rimSilver)" stroke-width="4.6" stroke-linejoin="round"/>
+      <use href="#wingShape" transform="matrix(0.975 0 0 0.975 4.25 7.25)" fill="none" stroke="#6a8aa8" stroke-width="1.2" opacity="0.8"/>
+
+      <!-- Orange orbs -->
+      <g>
+        <circle cx="55" cy="76" r="7" fill="url(#orbG)" stroke="#ffd0a0" stroke-width="1.4"/>
+        <circle cx="78" cy="250" r="5" fill="url(#orbG)" stroke="#ffd0a0" stroke-width="1.2"/>
+        <circle cx="115" cy="567" r="7" fill="url(#orbG)" stroke="#ffd0a0" stroke-width="1.4"/>
+        <circle cx="113" cy="565" r="2" fill="#fff6e0" opacity="0.9"/>
+        <circle cx="53" cy="74" r="2" fill="#fff6e0" opacity="0.9"/>
+      </g>
+    </g>
+
+    <!-- Wing animation and data pulses -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      .pulse {
+        animation: pulse-run 2.4s linear infinite;
+      }
+
+      .pulse2 {
+        animation: pulse-run 2.4s linear infinite;
+        animation-delay: -1.2s;
+      }
+
+      @keyframes pulse-run {
+        to { stroke-dashoffset: -60; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+
+        .pulse, .pulse2 {
+          animation: none;
+          opacity: 0;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Dotted antennae with orange tips -->
+  <g fill="none" stroke="#b8cde0" stroke-width="1.4" stroke-dasharray="1.4 3" stroke-linecap="round">
+    <path d="M311,238 C292,202 266,162 248,131"/>
+    <path d="M319,238 C338,202 364,162 382,131"/>
+  </g>
+  <g filter="url(#softGlow)">
+    <circle cx="248" cy="131" r="4.2" fill="url(#orbG)" stroke="#ffd0a0" stroke-width="1.2"/>
+    <circle cx="382" cy="131" r="4.2" fill="url(#orbG)" stroke="#ffd0a0" stroke-width="1.2"/>
+  </g>
+
+  <!-- Metallic segmented body -->
+  <g filter="url(#softGlow)">
+    <ellipse cx="315" cy="247" rx="14" ry="17" fill="url(#metal)" stroke="#a8c0d8" stroke-width="1.8"/>
+    <ellipse cx="315" cy="249" rx="8" ry="9" fill="#08121f" stroke="#3a5a78" stroke-width="1"/>
+    <ellipse cx="311" cy="243" rx="3" ry="4" fill="#ffffff" opacity="0.5"/>
+
+    <ellipse cx="315" cy="282" rx="17" ry="30" fill="url(#metal)" stroke="#a8c0d8" stroke-width="1.8"/>
+    <ellipse cx="315" cy="282" rx="10" ry="20" fill="none" stroke="#3a5a78" stroke-width="1"/>
+    <ellipse cx="309" cy="272" rx="3.4" ry="13" fill="#ffffff" opacity="0.28"/>
+    <circle cx="315" cy="322" r="3.4" fill="#6af4ff" stroke="#e8ffff" stroke-width="1"/>
+
+    <path d="M303,318 C300,360 306,420 315,484 C324,420 330,360 327,318 Z" fill="url(#metal)" stroke="#a8c0d8" stroke-width="1.8"/>
+    <g fill="none" stroke="#9ab4cc" stroke-width="1.3" opacity="0.9">
+      <path d="M304,334 Q315,340 326,334"/>
+      <path d="M304.5,348 Q315,354 325.5,348"/>
+      <path d="M305,362 Q315,368 325,362"/>
+      <path d="M305.5,376 Q315,382 324.5,376"/>
+      <path d="M306,390 Q315,396 324,390"/>
+      <path d="M307,404 Q315,410 323,404"/>
+      <path d="M308,418 Q315,423 322,418"/>
+      <path d="M309,432 Q315,437 321,432"/>
+      <path d="M310,446 Q315,450 320,446"/>
+      <path d="M311.5,460 Q315,463 318.5,460"/>
+      <path d="M312.5,473 Q315,475 317.5,473"/>
+    </g>
+    <ellipse cx="310" cy="380" rx="2.4" ry="48" fill="#ffffff" opacity="0.14"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxYjk5YmQ5ZC1jYmJmLTQ5MGItOWYzOC02MWFmNTYwNzFlMjcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIVelNQ8uB9M5GVOMn6sLEUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4NmQwYjZmMi1iZGRlLTRmZTUtYTVmNS0xYjNkMjRhMTUyYmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSjePkMckitUBj00PNLT00QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggAG5kM6MBNZ92hVn7iSw/hcdCWb8gBe0+W4GT4jowD9OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHANadZ1s7nwcj+L3lno6eIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKKuDUfRCCgyFWjzV6Chp4fd2jqs/tqxqxPEpF9Vr3otZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GU0mZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjFiOTliZDlkLWNiYmYtNDkwYi05ZjM4LTYxYWY1NjA3MWUyNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjg2NDk5OTk3LTYyYTctNDllMi1iODVhLWVmNTVjNmVjMTY3N3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAAbmQzowE1n3aFWfuJLD+Fx0JZvyAF7T5bgZPiOjAP06JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrP43HPeKJtCf6jUXrtUi1Ey+CuxXaKcLwoAMueJ/tIeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSvpoh6jyrUQVbQDNgL2aI/1IzzqDsIZzocOl9fFBlgV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDTQME93jCr/h5pGa/xJCQ2Sni2RzBbi4cB07UuS6QQVUDMZy16d/7rWR3qPv7BpooSLsb4/d0LPEQ6EqxbSPng=</c2pa:manifest></metadata></svg>

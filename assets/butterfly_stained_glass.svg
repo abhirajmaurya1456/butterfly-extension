@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Stained Glass Butterfly</title>
+  <desc>A symmetrical stained-glass butterfly built from jewel-coloured polygonal facets separated by dark lead lines, with glints, rivets, gold edging and an angular faceted body. The wings flap gently. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="gRuby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a98"/>
+      <stop offset="1" stop-color="#b0123a"/>
+    </linearGradient>
+    <linearGradient id="gSapphire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ac4ff"/>
+      <stop offset="1" stop-color="#1a3ab0"/>
+    </linearGradient>
+    <linearGradient id="gEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7affc8"/>
+      <stop offset="1" stop-color="#0a8a5a"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffec8a"/>
+      <stop offset="1" stop-color="#e08a10"/>
+    </linearGradient>
+    <linearGradient id="gAmethyst" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dcb0ff"/>
+      <stop offset="1" stop-color="#6a2ab8"/>
+    </linearGradient>
+    <linearGradient id="gAqua" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9af4ff"/>
+      <stop offset="1" stop-color="#10a0c0"/>
+    </linearGradient>
+    <linearGradient id="gRose" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb8e4"/>
+      <stop offset="1" stop-color="#c03a90"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0a8"/>
+      <stop offset="0.5" stop-color="#e0a82a"/>
+      <stop offset="1" stop-color="#8a5a10"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Rivet ornament -->
+    <g id="rivet">
+      <circle r="3.2" fill="#fff2c0" stroke="#140c20" stroke-width="1"/>
+      <circle r="1.1" cx="-0.8" cy="-0.8" fill="#ffffff"/>
+    </g>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <!-- Upper wing facets -->
+      <g stroke="#140c20" stroke-width="3" stroke-linejoin="round">
+        <polygon points="300,254 236,196 250,230" fill="url(#gAmber)"/>
+        <polygon points="236,196 168,128 204,190 250,230" fill="url(#gRuby)"/>
+        <polygon points="168,128 96,66 154,140 204,190" fill="url(#gRose)"/>
+        <polygon points="96,66 48,46 104,98 154,140" fill="url(#gAmethyst)"/>
+        <polygon points="48,46 30,84 66,110 104,98" fill="url(#gSapphire)"/>
+        <polygon points="30,84 40,150 76,160 66,110" fill="url(#gAqua)"/>
+        <polygon points="40,150 74,206 106,200 76,160" fill="url(#gEmerald)"/>
+        <polygon points="74,206 130,252 150,236 106,200" fill="url(#gAmber)"/>
+        <polygon points="130,252 210,276 210,252 150,236" fill="url(#gRuby)"/>
+        <polygon points="210,276 300,266 210,252" fill="url(#gRose)"/>
+
+        <polygon points="300,254 250,230 190,214" fill="url(#gSapphire)"/>
+        <polygon points="190,214 250,230 204,190" fill="url(#gAqua)"/>
+        <polygon points="190,214 204,190 154,140" fill="url(#gAmethyst)"/>
+        <polygon points="190,214 154,140 104,98" fill="url(#gAmber)"/>
+        <polygon points="190,214 104,98 66,110" fill="url(#gEmerald)"/>
+        <polygon points="190,214 66,110 76,160" fill="url(#gRuby)"/>
+        <polygon points="190,214 76,160 106,200" fill="url(#gSapphire)"/>
+        <polygon points="190,214 106,200 150,236" fill="url(#gRose)"/>
+        <polygon points="190,214 150,236 210,252" fill="url(#gAqua)"/>
+        <polygon points="190,214 210,252 300,266" fill="url(#gAmber)"/>
+        <polygon points="190,214 300,266 300,254" fill="url(#gAmethyst)"/>
+      </g>
+
+      <!-- Glints -->
+      <g fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.65">
+        <path d="M244,208 L258,222"/>
+        <path d="M196,150 L178,168"/>
+        <path d="M132,100 L114,116"/>
+        <path d="M58,70 L46,88"/>
+        <path d="M50,132 L44,114"/>
+        <path d="M82,194 L66,170"/>
+        <path d="M150,242 L132,232"/>
+        <path d="M218,262 L248,258"/>
+        <path d="M168,200 L186,190"/>
+        <path d="M120,156 L98,142"/>
+      </g>
+      <g fill="#ffffff" opacity="0.22">
+        <polygon points="236,196 168,128 204,190"/>
+        <polygon points="96,66 48,46 104,98"/>
+        <polygon points="40,150 74,206 76,160"/>
+        <polygon points="190,214 250,230 204,190"/>
+      </g>
+
+      <!-- Gold edging -->
+      <path d="M300,254 L236,196 L168,128 L96,66 L48,46 L30,84 L40,150 L74,206 L130,252 L210,276 L300,266 Z"
+            fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <!-- Rivets on the inner vertices -->
+      <use href="#rivet" x="250" y="230"/><use href="#rivet" x="204" y="190"/>
+      <use href="#rivet" x="154" y="140"/><use href="#rivet" x="104" y="98"/>
+      <use href="#rivet" x="66" y="110"/><use href="#rivet" x="76" y="160"/>
+      <use href="#rivet" x="106" y="200"/><use href="#rivet" x="150" y="236"/>
+      <use href="#rivet" x="210" y="252"/><use href="#rivet" x="190" y="214"/>
+
+      <!-- Lower wing facets -->
+      <g stroke="#140c20" stroke-width="3" stroke-linejoin="round">
+        <polygon points="300,278 240,286 244,306" fill="url(#gRose)"/>
+        <polygon points="240,286 176,304 190,320 244,306" fill="url(#gSapphire)"/>
+        <polygon points="176,304 130,342 152,350 190,320" fill="url(#gAmber)"/>
+        <polygon points="130,342 112,392 134,392 152,350" fill="url(#gRuby)"/>
+        <polygon points="112,392 140,436 156,420 134,392" fill="url(#gEmerald)"/>
+        <polygon points="140,436 196,458 198,436 156,420" fill="url(#gAmethyst)"/>
+        <polygon points="196,458 250,442 238,424 198,436" fill="url(#gAqua)"/>
+        <polygon points="250,442 288,404 268,396 238,424" fill="url(#gRose)"/>
+        <polygon points="288,404 300,340 268,396" fill="url(#gAmber)"/>
+
+        <polygon points="206,376 244,306 190,320" fill="url(#gAqua)"/>
+        <polygon points="206,376 190,320 152,350" fill="url(#gRuby)"/>
+        <polygon points="206,376 152,350 134,392" fill="url(#gSapphire)"/>
+        <polygon points="206,376 134,392 156,420" fill="url(#gAmber)"/>
+        <polygon points="206,376 156,420 198,436" fill="url(#gRose)"/>
+        <polygon points="206,376 198,436 238,424" fill="url(#gEmerald)"/>
+        <polygon points="206,376 238,424 268,396" fill="url(#gAmethyst)"/>
+        <polygon points="206,376 268,396 300,340" fill="url(#gSapphire)"/>
+        <polygon points="206,376 300,340 300,278" fill="url(#gRuby)"/>
+        <polygon points="206,376 300,278 244,306" fill="url(#gEmerald)"/>
+      </g>
+
+      <g fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.65">
+        <path d="M250,300 L270,290"/>
+        <path d="M196,314 L222,308"/>
+        <path d="M144,340 L160,330"/>
+        <path d="M124,376 L128,358"/>
+        <path d="M130,420 L144,430"/>
+        <path d="M170,448 L190,452"/>
+        <path d="M224,432 L240,436"/>
+        <path d="M262,408 L278,402"/>
+        <path d="M200,350 L226,334"/>
+        <path d="M170,396 L184,388"/>
+      </g>
+      <g fill="#ffffff" opacity="0.22">
+        <polygon points="240,286 176,304 190,320 244,306"/>
+        <polygon points="112,392 140,436 156,420 134,392"/>
+        <polygon points="206,376 238,424 268,396"/>
+      </g>
+
+      <path d="M300,278 L240,286 L176,304 L130,342 L112,392 L140,436 L196,458 L250,442 L288,404 L300,340"
+            fill="none" stroke="url(#gold)" stroke-width="2.6" stroke-linejoin="round"/>
+
+      <use href="#rivet" x="244" y="306"/><use href="#rivet" x="190" y="320"/>
+      <use href="#rivet" x="152" y="350"/><use href="#rivet" x="134" y="392"/>
+      <use href="#rivet" x="156" y="420"/><use href="#rivet" x="198" y="436"/>
+      <use href="#rivet" x="238" y="424"/><use href="#rivet" x="268" y="396"/>
+      <use href="#rivet" x="206" y="376"/>
+    </g>
+
+    <!-- Wing animation -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Angular antennae -->
+  <g fill="none" stroke="url(#gold)" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M309,228 L286,176 L292,170 L262,124 L268,118 L240,86"/>
+    <path d="M321,228 L344,176 L338,170 L368,124 L362,118 L390,86"/>
+  </g>
+  <polygon points="240,76 248,86 240,96 232,86" fill="url(#gRuby)" stroke="#140c20" stroke-width="1.6"/>
+  <polygon points="390,76 398,86 390,96 382,86" fill="url(#gRuby)" stroke="#140c20" stroke-width="1.6"/>
+
+  <!-- Faceted body -->
+  <g filter="url(#softGlow)" stroke="#140c20" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="315,224 328,232 328,246 315,254 302,246 302,232" fill="url(#gold)"/>
+    <polygon points="315,224 328,232 315,238 302,232" fill="#fff0a8" opacity="0.8"/>
+    <polygon points="315,256 332,276 315,320 298,276" fill="url(#gAmber)"/>
+    <polygon points="315,256 332,276 315,282 298,276" fill="#ffffff" opacity="0.3"/>
+    <polygon points="315,322 328,340 315,358 302,340" fill="url(#gold)"/>
+    <polygon points="315,358 326,374 315,390 304,374" fill="url(#gAmber)"/>
+    <polygon points="315,390 323,402 315,414 307,402" fill="url(#gold)"/>
+  </g>
+  <g fill="#fff6d0">
+    <circle cx="310" cy="236" r="2"/><circle cx="320" cy="236" r="2"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjYmEzNGYwMy1iZTg2LTQ3MzgtOTQyOS1hN2Q4OWVjYWUwOTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHzo6hEYNgQVvfKOeyPUk/cAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1MDgxOTk4YS0yOTBmLTQ0NzgtYmVkMi03Y2VhMTY4YjY0OTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoWZtLEDYmFSzW0+zaYt6N8AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggo3M15Qmtqv0bG7uxB//yCjOUVcGCmYN5iVm9+c9b4NukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLssPpZo3u3a4VMWYbXXYA8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIB4RNW2Y9qcP18drhKNOrBB3JAOO4LmavNs3U1uuao4rZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSwrZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNiYTM0ZjAzLWJlODYtNDczOC05NDI5LWE3ZDg5ZWNhZTA5NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIyMDViMDA3LTQzN2QtNDVhOS1hNGY3LTdmOWYwY2MwZDM4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCjczXlCa2q/Rsbu7EH//IKM5RVwYKZg3mJWb35z1vg26JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/sD8pDWdiIcm3gKNqfmnWE7UQbkgOUlIdcvgdZFdngqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMzSnCD9gXxlCtwxIVjuI27+VeMsVNsRv5wZSg0W6HPV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNHwmdpBxTz7AG6kFfrFk3c8eb++SgtnJn+nHSbUPVwKmDnd2GUAYRmq2tGXvGTZq0+uuuJWzOS3DT6/ty4fsPc=</c2pa:manifest></metadata></svg>

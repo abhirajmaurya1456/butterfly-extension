@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 360px;
+    max-height: 600px;
+    overflow-y: auto;
+    background: #15121f;
+    color: #f5edff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 18px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 0 14px rgba(168, 85, 247, 0.28);
+}
+
+.header h1 {
+    font-size: 22px;
+    color: #e9d5ff;
+}
+
+.header p {
+    margin-top: 5px;
+    font-size: 11px;
+    color: #a78bba;
+}
+
+.version {
+    font-size: 10px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #35234d;
+    color: #d8b4fe;
+}
+
+.settings,
+.collection-section {
+    padding: 14px;
+    background: #211a30;
+    border: 1px solid #3c2b52;
+    border-radius: 14px;
+}
+
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #3c2b52;
+}
+
+.setting-row h3 {
+    font-size: 13px;
+}
+
+.setting-row p {
+    margin-top: 5px;
+    font-size: 10px;
+    color: #a78bba;
+}
+
+.setting {
+    margin-top: 17px;
+}
+
+.setting-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.setting-heading span {
+    color: #c4a5fd;
+    font-weight: bold;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #c084fc;
+    cursor: pointer;
+}
+
+select {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #59416e;
+    border-radius: 7px;
+    background: #30243f;
+    color: white;
+    outline: none;
+}
+
+.switch {
+    position: relative;
+    width: 39px;
+    height: 21px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #554765;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.25s;
+}
+
+.switch input:checked + .slider {
+    background: #9333ea;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(18px);
+}
+
+.collection-section {
+    margin-top: 14px;
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.collection-heading h2 {
+    font-size: 14px;
+    color: #f3e8ff;
+}
+
+.collection-heading p {
+    margin-top: 5px;
+    font-size: 10px;
+    color: #a78bba;
+}
+
+.selected-count {
+    flex-shrink: 0;
+    color: #d8b4fe;
+    background: #35234d;
+    padding: 5px 7px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+.collection-actions {
+    display: flex;
+    justify-content: space-between;
+    margin: 13px 0 10px;
+}
+
+.text-button {
+    border: 0;
+    background: transparent;
+    color: #c4a5fd;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.text-button:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.butterfly-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.butterfly-card {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px;
+    border: 1px solid #49365f;
+    border-radius: 9px;
+    background: #2a203b;
+    cursor: pointer;
+    transition: border-color 0.15s, background 0.15s;
+}
+
+.butterfly-card:hover {
+    background: #342747;
+}
+
+.butterfly-card.selected {
+    border-color: #a855f7;
+    background: #352447;
+}
+
+.butterfly-card img {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.butterfly-card span {
+    min-width: 0;
+    font-size: 10px;
+    line-height: 1.3;
+    color: #f5edff;
+}
+
+.butterfly-card input {
+    accent-color: #c084fc;
+    flex-shrink: 0;
+}
+
+.selection-message {
+    margin-top: 11px;
+    min-height: 26px;
+    color: #a78bba;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.selection-message.warning {
+    color: #fca5a5;
+}
+
+footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 10px;
+    color: #8b779e;
+}

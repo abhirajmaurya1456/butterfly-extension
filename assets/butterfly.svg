@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627">
+  <title>Neon Fantasy Butterfly</title>
+  <desc>A symmetrical neon butterfly with cyan, blue, violet and magenta ornamental wings. The background is transparent.</desc>
+  <defs>
+<linearGradient id="upperWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2fd0ff"/>
+      <stop offset="0.45" stop-color="#2a8fd8"/>
+      <stop offset="0.8" stop-color="#6a6fe0"/>
+      <stop offset="1" stop-color="#c25be0"/>
+    </linearGradient>
+
+    <linearGradient id="lowerWing" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#4fc3f0"/>
+      <stop offset="0.45" stop-color="#7f78e6"/>
+      <stop offset="1" stop-color="#d049d8"/>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f4ff"/>
+      <stop offset="0.5" stop-color="#8fb8e8"/>
+      <stop offset="1" stop-color="#e59cf0"/>
+    </linearGradient>
+
+    <radialGradient id="cell" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#1a7fc4"/>
+      <stop offset="0.6" stop-color="#2a5fb8"/>
+      <stop offset="1" stop-color="#4a3aa0"/>
+    </radialGradient>
+
+    <radialGradient id="pinkCell" cx="45%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#ff7bea"/>
+      <stop offset="0.5" stop-color="#b340d0"/>
+      <stop offset="1" stop-color="#4a2a96"/>
+    </radialGradient>
+
+    <radialGradient id="eye" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#f3c8ff"/>
+      <stop offset="0.5" stop-color="#9a58d0"/>
+      <stop offset="1" stop-color="#3a2a80"/>
+    </radialGradient>
+
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a8cf0"/>
+      <stop offset="0.35" stop-color="#9a4fe0"/>
+      <stop offset="0.7" stop-color="#d84fd0"/>
+      <stop offset="1" stop-color="#f4b6f0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Ocellus (ring ornament) -->
+    <g id="ring">
+      <circle r="11" fill="#6a3fa8" stroke="#d9a8f5" stroke-width="2"/>
+      <circle r="7" fill="url(#eye)" stroke="#f0d0ff" stroke-width="1"/>
+      <circle r="2.6" cx="-2" cy="-2" fill="#ffffff" opacity="0.8"/>
+    </g>
+    <g id="ringSm">
+      <circle r="8" fill="#5a3a9c" stroke="#d9a8f5" stroke-width="1.6"/>
+      <circle r="4.6" fill="url(#eye)"/>
+      <circle r="1.6" cx="-1.5" cy="-1.5" fill="#ffffff" opacity="0.8"/>
+    </g>
+
+    <!-- Left wing (drawn once, mirrored for right) -->
+    <g id="wing">
+      <!-- Upper wing -->
+      <path d="M300,252 C255,205 175,125 95,62 C62,38 28,38 24,72 C20,115 52,192 92,240 C135,285 225,288 300,264 Z"
+            fill="url(#upperWing)" stroke="url(#rim)" stroke-width="3.5" stroke-linejoin="round"/>
+      <!-- inner rim line -->
+      <path d="M292,254 C250,212 178,140 100,78 C74,58 46,58 43,80 C40,118 68,188 104,230 C140,270 222,276 292,258 Z"
+            fill="none" stroke="#bfe6ff" stroke-width="1.5" opacity="0.7"/>
+
+      <!-- Upper wing filigree cells -->
+      <path d="M270,236 C225,205 160,150 112,112 C92,98 70,104 70,125 C72,160 100,205 136,230 C172,254 235,254 270,240 Z"
+            fill="url(#cell)" stroke="#9fd8ff" stroke-width="2"/>
+      <path d="M118,128 C140,118 175,150 205,180 C185,185 150,170 130,155 C118,146 112,136 118,128 Z"
+            fill="#1d9ee0" stroke="#bfe9ff" stroke-width="1.5" opacity="0.9"/>
+      <path d="M150,205 C180,190 225,205 255,232 C215,242 175,232 150,205 Z"
+            fill="#6a4ad8" stroke="#d6b8ff" stroke-width="1.5" opacity="0.9"/>
+      <path d="M95,150 C110,170 130,198 150,215 C120,222 98,200 92,175 C90,164 91,156 95,150 Z"
+            fill="#c05ae0" stroke="#f0c8ff" stroke-width="1.5" opacity="0.85"/>
+
+      <!-- Upper wing veins -->
+      <g fill="none" stroke="#e7f6ff" stroke-width="1.8" stroke-linecap="round" opacity="0.85">
+        <path d="M300,258 C250,225 170,170 100,100"/>
+        <path d="M300,262 C240,245 160,215 80,170"/>
+        <path d="M298,266 C230,265 150,255 100,225"/>
+        <path d="M300,255 C260,205 200,140 150,80"/>
+      </g>
+      <g fill="none" stroke="#f5b5ff" stroke-width="1.4" stroke-linecap="round" opacity="0.8">
+        <path d="M296,262 C250,255 200,235 160,205"/>
+        <path d="M296,258 C255,235 205,200 170,160"/>
+      </g>
+
+      <!-- Upper wing ornaments -->
+      <use href="#ring" x="62" y="68"/>
+      <use href="#ringSm" x="88" y="94"/>
+      <use href="#ring" x="98" y="180"/>
+      <use href="#ringSm" x="72" y="150"/>
+      <use href="#ringSm" x="135" y="128"/>
+      <use href="#ringSm" x="148" y="238"/>
+      <use href="#ringSm" x="45" y="105"/>
+
+      <!-- Lower wing -->
+      <path d="M300,276 C240,286 160,300 122,336 C98,368 112,402 145,426 C185,456 196,500 186,540 C178,562 166,570 170,580 C182,590 204,582 207,560 C212,530 238,482 272,432 C292,402 302,352 300,300 Z"
+            fill="url(#lowerWing)" stroke="url(#rim)" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M292,284 C240,294 168,308 134,340 C116,366 126,394 152,414 C192,444 206,492 198,532"
+            fill="none" stroke="#d8ecff" stroke-width="1.5" opacity="0.7"/>
+
+      <!-- Lower wing big eye-shape -->
+      <path d="M285,300 C245,300 185,318 160,348 C150,372 172,392 205,396 C245,398 285,370 292,330 Z"
+            fill="url(#cell)" stroke="#9fd8ff" stroke-width="2"/>
+      <path d="M270,318 C240,318 196,332 182,352 C180,368 200,376 228,374 C256,370 276,350 278,326 Z"
+            fill="url(#pinkCell)" stroke="#ffc8f6" stroke-width="2"/>
+      <path d="M258,330 C238,332 214,342 206,354 C212,360 230,360 246,352 C256,346 260,338 258,330 Z"
+            fill="#ff9af0" opacity="0.7"/>
+
+      <!-- Lower wing lower swirl cells -->
+      <path d="M262,408 C240,425 215,455 205,490 C198,512 196,528 196,540 C214,520 236,480 262,438 Z"
+            fill="url(#pinkCell)" stroke="#f2c0ff" stroke-width="1.6" opacity="0.9"/>
+      <path d="M170,420 C190,420 215,440 225,470 C205,468 180,455 168,438 Z"
+            fill="#7a3fc8" stroke="#d8aaff" stroke-width="1.5" opacity="0.9"/>
+
+      <!-- Lower wing veins -->
+      <g fill="none" stroke="#e9d8ff" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+        <path d="M298,300 C250,330 200,380 160,420"/>
+        <path d="M298,330 C262,380 232,430 212,480"/>
+        <path d="M298,285 C240,296 175,312 130,345"/>
+      </g>
+
+      <!-- Lower wing ornaments -->
+      <use href="#ring" x="132" y="372"/>
+      <use href="#ringSm" x="118" y="345"/>
+      <use href="#ringSm" x="158" y="332"/>
+      <use href="#ring" x="150" y="405"/>
+      <use href="#ringSm" x="185" y="432"/>
+      <use href="#ringSm" x="205" y="462"/>
+      <use href="#ringSm" x="176" y="520"/>
+      <use href="#ringSm" x="236" y="436"/>
+      <use href="#ringSm" x="262" y="396"/>
+
+      <!-- Tail curl highlight -->
+      <path d="M187,545 C180,562 168,568 171,579 C181,587 201,581 205,562"
+            fill="none" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
+    </g>
+    <!-- Wing animation -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+      }
+    </style>
+  </defs>
+<!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Antennae -->
+  <g fill="none" stroke="url(#rim)" stroke-width="3.5" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M309,228 C300,170 255,110 222,78"/>
+    <path d="M254,108 C240,98 232,92 224,80"/>
+    <path d="M222,78 C240,82 258,92 266,104"/>
+    <path d="M321,228 C330,170 375,110 408,78"/>
+    <path d="M376,108 C390,98 398,92 406,80"/>
+    <path d="M408,78 C390,82 372,92 364,104"/>
+  </g>
+  <g fill="none" stroke="#e8b0ff" stroke-width="1.4" opacity="0.8">
+    <path d="M311,226 C303,172 262,116 232,86"/>
+    <path d="M319,226 C327,172 368,116 398,86"/>
+  </g>
+
+  <!-- Body -->
+  <g filter="url(#softGlow)">
+    <!-- Head -->
+    <circle cx="315" cy="238" r="13" fill="url(#eye)" stroke="#d6c0ff" stroke-width="2"/>
+    <circle cx="311" cy="233" r="4" fill="#fff" opacity="0.8"/>
+    <!-- Thorax -->
+    <path d="M315,254 C296,260 294,290 300,312 C304,326 326,326 330,312 C336,290 334,260 315,254 Z"
+          fill="url(#bodyGrad)" stroke="#d6c0ff" stroke-width="2.2"/>
+    <ellipse cx="311" cy="278" rx="4" ry="14" fill="#fff" opacity="0.35"/>
+    <!-- Abdomen -->
+    <path d="M315,322 C298,334 296,372 305,402 C309,414 321,414 325,402 C334,372 332,334 315,322 Z"
+          fill="url(#bodyGrad)" stroke="#e6d0ff" stroke-width="2.2"/>
+    <g stroke="#ffe0fb" stroke-width="1.2" opacity="0.6" fill="none">
+      <path d="M302,345 Q315,352 328,345"/>
+      <path d="M301,362 Q315,369 329,362"/>
+      <path d="M302,380 Q315,387 328,380"/>
+    </g>
+    <ellipse cx="311" cy="365" rx="3" ry="22" fill="#fff" opacity="0.3"/>
+  </g>
+</svg>

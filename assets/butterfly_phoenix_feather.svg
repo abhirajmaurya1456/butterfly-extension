@@ -1,0 +1,256 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Phoenix Feather Butterfly</title>
+  <desc>A symmetrical phoenix-style butterfly whose wings are built from layered fanned feathers with rachis and barbs, shading from crimson through orange to gold, with a glowing ember orb at the wing roots, sparks and a feathered crest. The wings flap gently. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="fgLong" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="0.45" stop-color="#ff7a22"/>
+      <stop offset="1" stop-color="#8a0a2a"/>
+    </linearGradient>
+
+    <linearGradient id="fgCov" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.5" stop-color="#ffb030"/>
+      <stop offset="1" stop-color="#ff5a22"/>
+    </linearGradient>
+
+    <linearGradient id="fgTiny" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffe6a0"/>
+    </linearGradient>
+
+    <radialGradient id="orbG" cx="45%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#ffe27a"/>
+      <stop offset="1" stop-color="#ff6a1a"/>
+    </radialGradient>
+
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="0.35" stop-color="#c8501a"/>
+      <stop offset="0.7" stop-color="#5a0e24"/>
+      <stop offset="1" stop-color="#ffb040"/>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6d0"/>
+      <stop offset="0.5" stop-color="#ffc060"/>
+      <stop offset="1" stop-color="#ff7a4a"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Feather construction: a unit feather 100 long, pointing up from the origin -->
+    <path id="fShape" d="M0,0 C-14,-14 -18,-60 0,-100 C18,-60 14,-14 0,0 Z"/>
+
+    <g id="fBarbs" fill="none" stroke="#ffe6a0" stroke-width="0.7" stroke-linecap="round" opacity="0.8">
+      <path d="M0,-4 L0,-98" stroke-width="1.3" opacity="1"/>
+      <path d="M0,-12 L-7,-22 M0,-12 L7,-22"/>
+      <path d="M0,-24 L-10,-34 M0,-24 L10,-34"/>
+      <path d="M0,-36 L-11,-46 M0,-36 L11,-46"/>
+      <path d="M0,-48 L-10,-58 M0,-48 L10,-58"/>
+      <path d="M0,-60 L-9,-70 M0,-60 L9,-70"/>
+      <path d="M0,-72 L-7,-82 M0,-72 L7,-82"/>
+      <path d="M0,-84 L-4,-93 M0,-84 L4,-93"/>
+    </g>
+
+    <g id="fLong">
+      <use href="#fShape" fill="url(#fgLong)" stroke="#ffd98a" stroke-width="0.6"/>
+      <use href="#fBarbs"/>
+    </g>
+
+    <g id="fCov">
+      <use href="#fShape" fill="url(#fgCov)" stroke="#fff0b8" stroke-width="0.6"/>
+      <use href="#fBarbs"/>
+    </g>
+
+    <g id="fTiny">
+      <use href="#fShape" fill="url(#fgTiny)" stroke="#ffe6a0" stroke-width="0.6"/>
+      <use href="#fBarbs" opacity="0.6"/>
+    </g>
+
+    <!-- Spark ornament -->
+    <path id="spark" d="M0,-6 L1.4,-1.4 L6,0 L1.4,1.4 L0,6 L-1.4,1.4 L-6,0 L-1.4,-1.4 Z" fill="#fff3c0"/>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <!-- Lower wing feathers (drawn first, they sit beneath) -->
+      <g>
+        <use href="#fLong" transform="translate(300 286) rotate(-158) scale(1.5)"/>
+        <use href="#fLong" transform="translate(300 286) rotate(-146) scale(1.72)"/>
+        <use href="#fLong" transform="translate(300 286) rotate(-134) scale(1.86)"/>
+        <use href="#fLong" transform="translate(300 286) rotate(-122) scale(1.98)"/>
+        <use href="#fLong" transform="translate(300 286) rotate(-110) scale(2.06)"/>
+        <use href="#fLong" transform="translate(300 286) rotate(-98) scale(2.16)"/>
+
+        <use href="#fCov" transform="translate(300 286) rotate(-152) scale(1.1)"/>
+        <use href="#fCov" transform="translate(300 286) rotate(-140) scale(1.2)"/>
+        <use href="#fCov" transform="translate(300 286) rotate(-128) scale(1.25)"/>
+        <use href="#fCov" transform="translate(300 286) rotate(-116) scale(1.3)"/>
+        <use href="#fCov" transform="translate(300 286) rotate(-104) scale(1.3)"/>
+
+        <use href="#fTiny" transform="translate(300 286) rotate(-140) scale(0.7)"/>
+        <use href="#fTiny" transform="translate(300 286) rotate(-120) scale(0.7)"/>
+        <use href="#fTiny" transform="translate(300 286) rotate(-100) scale(0.7)"/>
+      </g>
+
+      <!-- Upper wing feathers -->
+      <g>
+        <use href="#fLong" transform="translate(300 262) rotate(-82) scale(2.54)"/>
+        <use href="#fLong" transform="translate(300 262) rotate(-70) scale(2.7)"/>
+        <use href="#fLong" transform="translate(300 262) rotate(-58) scale(2.8)"/>
+        <use href="#fLong" transform="translate(300 262) rotate(-46) scale(2.78)"/>
+        <use href="#fLong" transform="translate(300 262) rotate(-34) scale(2.62)"/>
+        <use href="#fLong" transform="translate(300 262) rotate(-22) scale(2.36)"/>
+
+        <use href="#fCov" transform="translate(300 262) rotate(-88) scale(1.55)"/>
+        <use href="#fCov" transform="translate(300 262) rotate(-76) scale(1.65)"/>
+        <use href="#fCov" transform="translate(300 262) rotate(-64) scale(1.72)"/>
+        <use href="#fCov" transform="translate(300 262) rotate(-52) scale(1.72)"/>
+        <use href="#fCov" transform="translate(300 262) rotate(-40) scale(1.65)"/>
+        <use href="#fCov" transform="translate(300 262) rotate(-28) scale(1.5)"/>
+
+        <use href="#fTiny" transform="translate(300 262) rotate(-85) scale(0.85)"/>
+        <use href="#fTiny" transform="translate(300 262) rotate(-65) scale(0.85)"/>
+        <use href="#fTiny" transform="translate(300 262) rotate(-45) scale(0.85)"/>
+        <use href="#fTiny" transform="translate(300 262) rotate(-25) scale(0.85)"/>
+      </g>
+
+      <!-- Sparks at the feather tips -->
+      <g>
+        <use href="#spark" x="212" y="43"/><use href="#spark" x="153" y="45"/>
+        <use href="#spark" x="100" y="69"/><use href="#spark" x="63" y="114"/>
+        <use href="#spark" x="46" y="170"/><use href="#spark" x="49" y="227"/>
+        <use href="#spark" x="86" y="316"/><use href="#spark" x="106" y="356"/>
+        <use href="#spark" x="132" y="391"/><use href="#spark" x="166" y="415"/>
+        <use href="#spark" x="204" y="429"/><use href="#spark" x="244" y="425"/>
+      </g>
+
+      <!-- Drifting embers -->
+      <g fill="#ffd070" opacity="0.85">
+        <circle cx="30" cy="120" r="2"/><circle cx="24" cy="196" r="2.4"/>
+        <circle cx="62" cy="34" r="1.8"/><circle cx="130" cy="22" r="2.2"/>
+        <circle cx="186" cy="18" r="1.8"/><circle cx="252" cy="36" r="2"/>
+        <circle cx="70" cy="290" r="2"/><circle cx="96" cy="400" r="2.2"/>
+        <circle cx="150" cy="446" r="1.8"/><circle cx="222" cy="452" r="2"/>
+      </g>
+
+      <!-- Ember orb at the wing roots -->
+      <circle cx="298" cy="274" r="13" fill="url(#orbG)" opacity="0.9"/>
+      <circle cx="298" cy="274" r="13" fill="none" stroke="#fff3c0" stroke-width="1.4"/>
+      <circle cx="294" cy="270" r="3.4" fill="#ffffff" opacity="0.9"/>
+    </g>
+
+    <!-- Wing animation -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Antennae with feather tips -->
+  <g fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M309,228 C300,172 262,122 232,92"/>
+    <path d="M321,228 C330,172 368,122 398,92"/>
+  </g>
+  <use href="#fCov" transform="translate(230 94) rotate(-38) scale(0.22)"/>
+  <use href="#fCov" transform="translate(400 94) rotate(38) scale(0.22)"/>
+
+  <!-- Feathered crest -->
+  <use href="#fLong" transform="translate(315 228) rotate(-26) scale(0.3)"/>
+  <use href="#fLong" transform="translate(315 228) rotate(26) scale(0.3)"/>
+  <use href="#fCov" transform="translate(315 228) rotate(0) scale(0.34)"/>
+
+  <!-- Body -->
+  <g filter="url(#softGlow)">
+    <circle cx="315" cy="240" r="13" fill="url(#bodyGrad)" stroke="#fff0b8" stroke-width="2"/>
+    <circle cx="311" cy="235" r="3.8" fill="#fff" opacity="0.85"/>
+    <circle cx="321" cy="236" r="2" fill="#ffe27a"/>
+
+    <path d="M315,256 C296,262 294,292 300,314 C304,328 326,328 330,314 C336,292 334,262 315,256 Z"
+          fill="url(#bodyGrad)" stroke="#fff0b8" stroke-width="2.2"/>
+    <ellipse cx="311" cy="280" rx="4" ry="14" fill="#fff" opacity="0.3"/>
+
+    <path d="M315,324 C298,336 296,374 305,404 C309,416 321,416 325,404 C334,374 332,336 315,324 Z"
+          fill="url(#bodyGrad)" stroke="#fff0b8" stroke-width="2.2"/>
+
+    <g stroke="#ffd070" stroke-width="1.3" opacity="0.8" fill="none">
+      <path d="M302,347 Q315,354 328,347"/>
+      <path d="M301,364 Q315,371 329,364"/>
+      <path d="M302,382 Q315,389 328,382"/>
+    </g>
+    <g fill="#ffe27a">
+      <circle cx="308" cy="270" r="2"/><circle cx="322" cy="270" r="2"/>
+      <circle cx="306" cy="290" r="2"/><circle cx="324" cy="290" r="2"/>
+    </g>
+    <ellipse cx="311" cy="367" rx="3" ry="22" fill="#fff" opacity="0.2"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkYzA4MGU5MC0zMTQ1LTQ4MzgtYTg0OS1jZjViOGJiNWQ3YjMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHyvkRiSucjhBDaZWFaIVBYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNDI1M2M3My1lMmExLTRkOTctYTY1OS1mMmE3NmY2ZTc0MzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoLIZmduu2LL358Rxd3I4AqwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGFEUjYVPSYJVF/eD5Zt8qZL8I/BykHUL85IHBlvmRJ2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNnqciJkrq759hoNadW/HIUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGCpeIgAyex4KXTVAvIxzBAgr5t7UwWibLCQ9WI2H/94ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSppZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRjMDgwZTkwLTMxNDUtNDgzOC1hODQ5LWNmNWI4YmI1ZDdiMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc2MWYzNWExLWM2Y2EtNDBhMC1iODQyLTIxMmJmM2FiMWFmMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAYURSNhU9JglUX94Plm3ypkvwj8HKQdQvzkgcGW+ZEnaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgge8KXT77u6/buPKNEpl+O/A+YUbcR7xQRw2M2mGfLYZuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSMlDySJj4tOmIziYOczLn+c8lA+edJpjI1fs2OR197F0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHIVcmoy5otZoXZssmZivoiWWemenshQP0F54Tq37C3IUbWwg/Chmw6z1nCK3XO5mtuYfroZuNN4DpsbqlMrzHg=</c2pa:manifest></metadata></svg>

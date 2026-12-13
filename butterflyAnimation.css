@@ -1,0 +1,21 @@
+
+.butterfly-effect {
+    position: fixed;
+
+    width: 120px;
+    height: 120px;
+
+    display: block;
+    object-fit: contain;
+
+    pointer-events: none;
+    user-select: none;
+
+    z-index: 2147483647;
+
+    opacity: 0;
+
+    transform-origin: center center;
+
+    will-change: transform, opacity;
+}

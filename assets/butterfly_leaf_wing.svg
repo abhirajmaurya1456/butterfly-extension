@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Leaf Wing Butterfly</title>
+  <desc>A symmetrical brimstone-style butterfly whose pointed wings mimic leaves, with a central midrib, pinnate side veins, rust speckles, orange spots and dewdrop ornaments. The wings flap gently. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="upperWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbff9a"/>
+      <stop offset="0.4" stop-color="#d4f050"/>
+      <stop offset="0.75" stop-color="#8cc83a"/>
+      <stop offset="1" stop-color="#5a9a2a"/>
+    </linearGradient>
+
+    <linearGradient id="lowerWing" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#f4ff8a"/>
+      <stop offset="0.5" stop-color="#bce448"/>
+      <stop offset="1" stop-color="#6aa832"/>
+    </linearGradient>
+
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6ffd0"/>
+      <stop offset="0.5" stop-color="#b8e060"/>
+      <stop offset="1" stop-color="#e0c060"/>
+    </linearGradient>
+
+    <radialGradient id="dewG" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#d8f8d0"/>
+      <stop offset="1" stop-color="#6ac0a0"/>
+    </radialGradient>
+
+    <radialGradient id="spotG" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffe0a0"/>
+      <stop offset="0.5" stop-color="#ff9a30"/>
+      <stop offset="1" stop-color="#d0600a"/>
+    </radialGradient>
+
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ab860"/>
+      <stop offset="0.35" stop-color="#4a6a24"/>
+      <stop offset="0.7" stop-color="#2a4214"/>
+      <stop offset="1" stop-color="#8aa850"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Wing ornaments -->
+    <g id="dew">
+      <circle r="8" fill="#3a6a24" stroke="#e8ffb0" stroke-width="1.6"/>
+      <circle r="5" fill="url(#dewG)"/>
+      <circle r="1.8" cx="-1.8" cy="-1.8" fill="#ffffff"/>
+    </g>
+
+    <g id="dewSm">
+      <circle r="5.5" fill="#3a6a24" stroke="#e8ffb0" stroke-width="1.3"/>
+      <circle r="3.4" fill="url(#dewG)"/>
+      <circle r="1.2" cx="-1.2" cy="-1.2" fill="#ffffff"/>
+    </g>
+
+    <g id="orangeSpot">
+      <circle r="10" fill="#7a3a10" stroke="#ffe0a0" stroke-width="1.4"/>
+      <circle r="7.4" fill="url(#spotG)"/>
+      <circle r="3" fill="#ffe8b8" opacity="0.8"/>
+    </g>
+
+    <!-- Wing outlines (pointed leaf shapes) -->
+    <path id="uShape" d="M300,258 C260,218 204,164 142,110 C112,84 80,60 50,46 C40,42 34,50 40,62 C60,100 78,150 110,198 C140,240 200,270 300,268 Z"/>
+    <path id="lShape" d="M300,280 C250,286 190,298 150,330 C120,356 112,392 128,424 C136,440 134,456 120,476 C148,474 176,458 196,432 C230,396 276,376 296,336 C304,316 304,298 300,280 Z"/>
+
+    <clipPath id="clipU"><use href="#uShape"/></clipPath>
+    <clipPath id="clipL"><use href="#lShape"/></clipPath>
+
+    <!-- Pinnate veins -->
+    <g id="veinsU" fill="none" stroke-linecap="round">
+      <path d="M269,242 Q195,258 122,274"/>
+      <path d="M245,221 Q171,237 98,253"/>
+      <path d="M221,199 Q147,215 74,231"/>
+      <path d="M196,177 Q123,193 50,209"/>
+      <path d="M172,156 Q99,172 26,187"/>
+      <path d="M148,134 Q75,150 1,166"/>
+      <path d="M124,113 Q51,129 -23,144"/>
+      <path d="M100,91 Q27,107 -47,123"/>
+      <path d="M75,69 Q2,85 -71,101"/>
+      <path d="M269,242 L276,218 M245,221 L252,197 M221,199 L228,175 M196,177 L203,153 M172,156 L179,132"/>
+    </g>
+
+    <g id="veinsL" fill="none" stroke-linecap="round">
+      <path d="M272,316 Q196,300 123,300"/>
+      <path d="M245,344 Q170,328 96,328"/>
+      <path d="M219,373 Q144,357 70,357"/>
+      <path d="M192,401 Q118,385 43,385"/>
+      <path d="M166,429 Q92,413 17,413"/>
+      <path d="M140,457 Q66,441 -9,441"/>
+      <path d="M272,316 L282,375 M245,344 L255,403 M219,373 L229,432 M192,401 L202,460"/>
+    </g>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <!-- Upper wing -->
+      <use href="#uShape" fill="url(#upperWing)"/>
+      <g clip-path="url(#clipU)">
+        <path d="M300,258 C260,218 204,164 142,110 C112,84 80,60 50,46 C100,100 180,190 300,250 Z" fill="#ffffe0" opacity="0.32"/>
+
+        <!-- Veins with highlights -->
+        <use href="#veinsU" stroke="#4a8a24" stroke-width="2"/>
+        <use href="#veinsU" stroke="#f4ffb0" stroke-width="0.8" opacity="0.7" transform="translate(1.6,1.8)"/>
+
+        <!-- Midrib -->
+        <path d="M298,266 L52,54" stroke="#3a6a1c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M298,263 L52,51" stroke="#f4ffb0" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+
+        <!-- Rust speckles -->
+        <g fill="#b0602a" opacity="0.85">
+          <ellipse cx="130" cy="190" rx="2.2" ry="1.4"/><ellipse cx="160" cy="212" rx="2.6" ry="1.6"/>
+          <ellipse cx="188" cy="232" rx="2.2" ry="1.4"/><ellipse cx="214" cy="248" rx="2.6" ry="1.6"/>
+          <ellipse cx="120" cy="160" rx="1.8" ry="1.2"/><ellipse cx="150" cy="182" rx="2.2" ry="1.4"/>
+          <ellipse cx="204" cy="218" rx="2.4" ry="1.5"/><ellipse cx="230" cy="232" rx="2" ry="1.3"/>
+          <ellipse cx="100" cy="170" rx="2" ry="1.3"/><ellipse cx="240" cy="250" rx="2.4" ry="1.5"/>
+          <ellipse cx="110" cy="194" rx="1.8" ry="1.2"/><ellipse cx="190" cy="180" rx="2" ry="1.3"/>
+          <ellipse cx="86" cy="140" rx="1.8" ry="1.2"/><ellipse cx="70" cy="110" rx="1.6" ry="1.1"/>
+        </g>
+
+        <!-- Darkened outer margin -->
+        <use href="#uShape" fill="none" stroke="#4a8a2a" stroke-width="14" opacity="0.55"/>
+
+        <use href="#orangeSpot" x="176" y="196"/>
+      </g>
+      <use href="#uShape" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linejoin="round"/>
+
+      <!-- Marginal dots -->
+      <g fill="#f4ffb0">
+        <circle cx="46" cy="66" r="2"/><circle cx="54" cy="92" r="2.2"/>
+        <circle cx="66" cy="124" r="2"/><circle cx="80" cy="154" r="2.2"/>
+        <circle cx="94" cy="182" r="2"/><circle cx="112" cy="206" r="2.2"/>
+        <circle cx="136" cy="226" r="2"/><circle cx="168" cy="246" r="2.2"/>
+        <circle cx="206" cy="258" r="2"/><circle cx="250" cy="262" r="2.2"/>
+        <circle cx="262" cy="230" r="2"/><circle cx="226" cy="194" r="2.2"/>
+        <circle cx="188" cy="152" r="2"/><circle cx="150" cy="118" r="2.2"/>
+        <circle cx="112" cy="88" r="2"/><circle cx="78" cy="62" r="2.2"/>
+      </g>
+
+      <!-- Upper ornaments -->
+      <use href="#dew" x="226" y="236"/>
+      <use href="#dewSm" x="150" y="222"/>
+      <use href="#dewSm" x="118" y="176"/>
+      <use href="#dewSm" x="206" y="168"/>
+      <use href="#dewSm" x="96" y="132"/>
+
+      <!-- Lower wing -->
+      <use href="#lShape" fill="url(#lowerWing)"/>
+      <g clip-path="url(#clipL)">
+        <path d="M300,284 C250,292 190,306 150,334 C196,326 256,312 300,306 Z" fill="#ffffe0" opacity="0.3"/>
+
+        <use href="#veinsL" stroke="#4a8a24" stroke-width="2"/>
+        <use href="#veinsL" stroke="#f4ffb0" stroke-width="0.8" opacity="0.7" transform="translate(1.6,1.8)"/>
+
+        <path d="M298,288 L122,476" stroke="#3a6a1c" stroke-width="5" stroke-linecap="round"/>
+        <path d="M296,286 L120,474" stroke="#f4ffb0" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+
+        <g fill="#b0602a" opacity="0.85">
+          <ellipse cx="170" cy="340" rx="2.2" ry="1.4"/><ellipse cx="200" cy="352" rx="2.6" ry="1.6"/>
+          <ellipse cx="150" cy="372" rx="2.2" ry="1.4"/><ellipse cx="178" cy="384" rx="2.4" ry="1.5"/>
+          <ellipse cx="140" cy="404" rx="2" ry="1.3"/><ellipse cx="166" cy="416" rx="2.4" ry="1.5"/>
+          <ellipse cx="226" cy="338" rx="2" ry="1.3"/><ellipse cx="240" cy="372" rx="2.4" ry="1.5"/>
+          <ellipse cx="214" cy="396" rx="2" ry="1.3"/><ellipse cx="136" cy="436" rx="1.8" ry="1.2"/>
+        </g>
+
+        <use href="#lShape" fill="none" stroke="#4a8a2a" stroke-width="14" opacity="0.55"/>
+
+        <use href="#orangeSpot" x="190" y="372"/>
+      </g>
+      <use href="#lShape" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linejoin="round"/>
+
+      <g fill="#f4ffb0">
+        <circle cx="250" cy="292" r="2"/><circle cx="206" cy="304" r="2.2"/>
+        <circle cx="166" cy="322" r="2"/><circle cx="136" cy="348" r="2.2"/>
+        <circle cx="124" cy="378" r="2"/><circle cx="134" cy="410" r="2.2"/>
+        <circle cx="132" cy="446" r="2"/><circle cx="170" cy="446" r="2.2"/>
+        <circle cx="204" cy="420" r="2"/><circle cx="244" cy="394" r="2.2"/>
+        <circle cx="280" cy="356" r="2"/>
+      </g>
+
+      <use href="#dew" x="232" y="330"/>
+      <use href="#dewSm" x="160" y="392"/>
+      <use href="#dewSm" x="214" y="372"/>
+      <use href="#dewSm" x="148" y="354"/>
+    </g>
+
+    <!-- Wing animation -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+  </g>
+
+  <!-- Antennae with pink clubs -->
+  <g fill="none" stroke="#3a5a1c" stroke-width="3" stroke-linecap="round">
+    <path d="M309,228 C300,172 262,122 228,92"/>
+    <path d="M321,228 C330,172 368,122 402,92"/>
+  </g>
+  <g fill="none" stroke="url(#rim)" stroke-width="1.2" stroke-linecap="round" opacity="0.9" filter="url(#softGlow)">
+    <path d="M311,226 C303,174 268,128 236,100"/>
+    <path d="M319,226 C327,174 362,128 394,100"/>
+  </g>
+  <ellipse cx="226" cy="90" rx="4.5" ry="8" transform="rotate(-48 226 90)" fill="#ff8aa8" stroke="#ffd0dc" stroke-width="1.2"/>
+  <ellipse cx="404" cy="90" rx="4.5" ry="8" transform="rotate(48 404 90)" fill="#ff8aa8" stroke="#ffd0dc" stroke-width="1.2"/>
+
+  <!-- Body -->
+  <g filter="url(#softGlow)">
+    <circle cx="315" cy="238" r="13" fill="url(#bodyGrad)" stroke="#d8f090" stroke-width="2"/>
+    <circle cx="311" cy="233" r="3.8" fill="#fff" opacity="0.75"/>
+
+    <path d="M315,254 C296,260 294,290 300,312 C304,326 326,326 330,312 C336,290 334,260 315,254 Z"
+          fill="url(#bodyGrad)" stroke="#d8f090" stroke-width="2.2"/>
+    <ellipse cx="311" cy="278" rx="4" ry="14" fill="#fff" opacity="0.28"/>
+
+    <path d="M315,322 C298,334 296,372 305,402 C309,414 321,414 325,402 C334,372 332,334 315,322 Z"
+          fill="url(#bodyGrad)" stroke="#d8f090" stroke-width="2.2"/>
+
+    <g stroke="#e8ffb0" stroke-width="1.2" opacity="0.7" fill="none">
+      <path d="M302,345 Q315,352 328,345"/>
+      <path d="M301,362 Q315,369 329,362"/>
+      <path d="M302,380 Q315,387 328,380"/>
+    </g>
+    <g fill="#ff9ab8">
+      <circle cx="308" cy="268" r="2"/><circle cx="322" cy="268" r="2"/>
+      <circle cx="306" cy="288" r="2"/><circle cx="324" cy="288" r="2"/>
+    </g>
+    <ellipse cx="311" cy="365" rx="3" ry="22" fill="#fff" opacity="0.18"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3M2E3ODI5ZS1mODY0LTQ2NTQtOTlhNy1mNGFhZTIwMTQ1OTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaM4pg1VtmFiF8MEU94LOw8sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMTczYTMyMy1kOTUyLTQ4NGEtYjBkMC0yYmI4OGJhN2IxNzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDdp7PSIEAuA6OLI/uYLjLAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqBsMQWnCp2P/j9SAIn+6ziRz/VZ/NpzWhO1rQt+jKpukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKyOd1rqzsWNoVkLQdulPmMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJJkFLDtP2MF4MIMApbnD/c+M4cd2JiOsVTKXXDnAZPcZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTEmZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjczYTc4MjllLWY4NjQtNDY1NC05OWE3LWY0YWFlMjAxNDU5Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmYxNTBiMGUwLTIyMTItNDc2Ni04OTZkLTU0YjIzNzkzN2E5ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCoGwxBacKnY/+P1IAif7rOJHP9Vn82nNaE7WtC36Mqm6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg6cAzxl+axIm7qdQ9JhraWdlgiwG57ws5KK/lQmE/Mp+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggiKturOs3MpjlGifNSsZNzqdWnDf9s/s35XNoU8O+QG90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNdaB6fPhQOP4LJWrcmwl3FhvJV44oAStbbryXmJvMH3zQFxLHB1D6201riS3svg7pkjKq4g9DUABI5voU3PWpc=</c2pa:manifest></metadata></svg>

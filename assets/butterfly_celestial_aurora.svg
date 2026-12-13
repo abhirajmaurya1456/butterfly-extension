@@ -1,0 +1,441 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 627" width="625" height="627" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Celestial Aurora Butterfly</title>
+  <desc>A symmetrical celestial butterfly with scalloped deep-space wings, drifting magenta, teal, violet and gold nebula clouds, a star field, flowing aurora ribbons, constellation lines with glowing star nodes, gold mandala and orbiting-planet ornaments, a row of moon phases, champagne-gold edging, long tails ending in crescent moons and a cosmic body with star-tipped antennae. The wings flap gently and the stars twinkle. The background is transparent.</desc>
+
+  <defs>
+    <linearGradient id="spaceU" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1080"/>
+      <stop offset="0.5" stop-color="#1a0a5a"/>
+      <stop offset="1" stop-color="#0a0630"/>
+    </linearGradient>
+
+    <linearGradient id="spaceL" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#1a0a5a"/>
+      <stop offset="0.55" stop-color="#2a0f7a"/>
+      <stop offset="1" stop-color="#0a0630"/>
+    </linearGradient>
+
+    <linearGradient id="goldRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6d0"/>
+      <stop offset="0.5" stop-color="#f0c060"/>
+      <stop offset="1" stop-color="#ff9ad0"/>
+    </linearGradient>
+
+    <linearGradient id="auroraG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2af0ff"/>
+      <stop offset="0.5" stop-color="#8a5aff"/>
+      <stop offset="1" stop-color="#ff4ad8"/>
+    </linearGradient>
+
+    <radialGradient id="nebMag" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff4ad8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ff4ad8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2af0ff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#2af0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8a5aff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8a5aff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd870" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffd870" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="moonG" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#fffbe8"/>
+      <stop offset="0.6" stop-color="#ffe6a0"/>
+      <stop offset="1" stop-color="#e8b84a"/>
+    </radialGradient>
+
+    <radialGradient id="planetT" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#e8ffff"/>
+      <stop offset="0.5" stop-color="#2af0ff"/>
+      <stop offset="1" stop-color="#1a5ad0"/>
+    </radialGradient>
+
+    <radialGradient id="planetM" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffe8fa"/>
+      <stop offset="0.5" stop-color="#ff4ad8"/>
+      <stop offset="1" stop-color="#8a1ab0"/>
+    </radialGradient>
+
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8a5aff" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#ff4ad8" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#2af0ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0630"/>
+      <stop offset="0.35" stop-color="#5a3ac0"/>
+      <stop offset="0.6" stop-color="#2a1480"/>
+      <stop offset="1" stop-color="#0a0630"/>
+    </linearGradient>
+
+    <pattern id="stars" patternUnits="userSpaceOnUse" width="60" height="60">
+      <circle cx="6" cy="12" r="0.8" fill="#ffffff" opacity="0.85"/>
+      <circle cx="22" cy="40" r="0.6" fill="#cfe8ff" opacity="0.8"/>
+      <circle cx="38" cy="8" r="0.7" fill="#ffffff" opacity="0.8"/>
+      <circle cx="52" cy="30" r="0.9" fill="#ffe8fa" opacity="0.9"/>
+      <circle cx="14" cy="52" r="0.6" fill="#ffffff" opacity="0.7"/>
+      <circle cx="44" cy="54" r="0.8" fill="#cfe8ff" opacity="0.85"/>
+      <circle cx="30" cy="24" r="0.5" fill="#ffffff" opacity="0.7"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nebBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+
+    <!-- Ornaments -->
+    <path id="spark" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#fff6d0"/>
+    <path id="sparkG" d="M0,-7 L1.6,-1.6 L7,0 L1.6,1.6 L0,7 L-1.6,1.6 L-7,0 L-1.6,-1.6 Z" fill="#ffd870"/>
+
+    <g id="mandala">
+      <circle r="30" fill="none" stroke="url(#goldRim)" stroke-width="1" opacity="0.9"/>
+      <circle r="23" fill="none" stroke="#f0c060" stroke-width="0.7" stroke-dasharray="2 3"/>
+      <g fill="none" stroke="#ffe6a0" stroke-width="0.9">
+        <ellipse cy="-15" rx="4.5" ry="10"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(45)"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(90)"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(135)"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(180)"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(225)"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(270)"/>
+        <ellipse cy="-15" rx="4.5" ry="10" transform="rotate(315)"/>
+      </g>
+      <circle r="9" fill="#0a0630" stroke="#ffd870" stroke-width="1.2"/>
+      <circle r="5.5" fill="url(#moonG)"/>
+    </g>
+
+    <g id="orbit">
+      <ellipse rx="40" ry="14" transform="rotate(-25)" fill="none" stroke="#8fe8ff" stroke-width="0.8" stroke-dasharray="3 3"/>
+      <circle cx="36.3" cy="-16.9" r="3.6" fill="url(#planetT)"/>
+      <circle cx="-36.3" cy="16.9" r="2.4" fill="url(#planetM)"/>
+    </g>
+
+    <!-- Moon phases -->
+    <g id="mNew"><circle r="5" fill="none" stroke="#ffe6a0" stroke-width="1"/></g>
+    <g id="mCres">
+      <circle r="5" fill="none" stroke="#ffe6a0" stroke-width="0.6" opacity="0.6"/>
+      <path d="M0,-5 A5,5 0 1 0 0,5 A3.4,5 0 1 1 0,-5 Z" fill="url(#moonG)"/>
+    </g>
+    <g id="mHalf">
+      <circle r="5" fill="none" stroke="#ffe6a0" stroke-width="0.6" opacity="0.6"/>
+      <path d="M0,-5 A5,5 0 1 0 0,5 Z" fill="url(#moonG)"/>
+    </g>
+    <g id="mGib">
+      <circle r="5" fill="none" stroke="#ffe6a0" stroke-width="0.6" opacity="0.6"/>
+      <path d="M0,-5 A5,5 0 1 0 0,5 A2.2,5 0 1 0 0,-5 Z" fill="url(#moonG)"/>
+    </g>
+    <g id="mFull"><circle r="5" fill="url(#moonG)"/></g>
+
+    <!-- Wing outlines (scalloped trailing edge; hindwing with a long tail) -->
+    <path id="uShape" d="M300,254 C262,200 196,124 118,70 C80,44 40,38 26,62 Q12,82 30,98 Q14,120 38,136 Q26,160 52,172 Q46,200 76,208 Q80,236 116,236 Q132,266 176,266 C220,276 268,274 300,266 Z"/>
+    <path id="lShape" d="M300,278 C250,284 190,296 150,324 Q126,342 126,368 Q108,384 124,404 Q112,424 138,436 Q136,458 160,462 Q170,486 192,486 C186,520 168,556 140,596 C132,608 140,618 150,612 C186,584 214,540 228,500 C240,468 268,438 288,404 C302,378 304,330 300,298 Z"/>
+
+    <clipPath id="clipU"><use href="#uShape"/></clipPath>
+    <clipPath id="clipL"><use href="#lShape"/></clipPath>
+
+    <!-- Left wing geometry (mirrored for the right wing) -->
+    <g id="wing">
+      <!-- Upper wing -->
+      <use href="#uShape" fill="url(#spaceU)"/>
+      <g clip-path="url(#clipU)">
+        <!-- Nebula clouds -->
+        <circle cx="120" cy="120" r="72" fill="url(#nebMag)"/>
+        <circle cx="210" cy="214" r="62" fill="url(#nebTeal)"/>
+        <circle cx="70" cy="170" r="52" fill="url(#nebViolet)"/>
+        <circle cx="272" cy="252" r="42" fill="url(#nebGold)"/>
+        <circle cx="200" cy="130" r="48" fill="url(#nebViolet)"/>
+        <use href="#uShape" fill="url(#stars)"/>
+
+        <!-- Aurora ribbons -->
+        <g fill="none" stroke="url(#auroraG)" stroke-linecap="round" filter="url(#nebBlur)" opacity="0.6">
+          <path d="M296,262 C240,232 176,176 96,110" stroke-width="20"/>
+          <path d="M296,266 C230,262 150,246 80,206" stroke-width="15"/>
+        </g>
+        <g fill="none" stroke="#e8f8ff" stroke-linecap="round" opacity="0.55">
+          <path d="M296,262 C240,232 176,176 96,110" stroke-width="0.9"/>
+          <path d="M296,266 C230,262 150,246 80,206" stroke-width="0.9"/>
+        </g>
+
+        <!-- Constellations -->
+        <g fill="none" stroke="#cfe8ff" stroke-width="0.9" opacity="0.75" stroke-linejoin="round">
+          <path d="M262,240 L226,208 L196,176 L168,134 L134,104 L98,82 L66,70"/>
+          <path d="M226,208 L190,230 L140,226 L100,200 L70,152"/>
+        </g>
+        <g fill="#ffffff">
+          <circle cx="262" cy="240" r="2.4"/><circle cx="226" cy="208" r="3"/>
+          <circle cx="196" cy="176" r="2.4"/><circle cx="168" cy="134" r="3"/>
+          <circle cx="134" cy="104" r="2.4"/><circle cx="98" cy="82" r="3"/>
+          <circle cx="66" cy="70" r="2.4"/><circle cx="190" cy="230" r="2.4"/>
+          <circle cx="140" cy="226" r="3"/><circle cx="100" cy="200" r="2.4"/>
+          <circle cx="70" cy="152" r="3"/>
+        </g>
+        <g fill="#cfe8ff" opacity="0.3">
+          <circle cx="226" cy="208" r="6"/><circle cx="168" cy="134" r="6"/>
+          <circle cx="98" cy="82" r="6"/><circle cx="140" cy="226" r="6"/>
+          <circle cx="70" cy="152" r="6"/>
+        </g>
+
+        <!-- Mandala and orbiting planets -->
+        <use href="#orbit" transform="translate(150 172) scale(1.1)"/>
+        <use href="#mandala" transform="translate(150 172) scale(1.1)"/>
+
+        <!-- Moon row along the trailing edge -->
+        <use href="#mFull" transform="translate(40 100) scale(0.7)"/>
+        <use href="#mCres" transform="translate(48 138) scale(0.7)"/>
+        <use href="#mFull" transform="translate(64 172) scale(0.7)"/>
+        <use href="#mCres" transform="translate(90 206) scale(0.7)"/>
+        <use href="#mFull" transform="translate(126 230) scale(0.7)"/>
+
+        <use href="#uShape" fill="none" stroke="#c890ff" stroke-width="12" opacity="0.25"/>
+      </g>
+      <use href="#uShape" fill="none" stroke="url(#goldRim)" stroke-width="3" stroke-linejoin="round"/>
+      <use href="#uShape" transform="matrix(0.975 0 0 0.975 4.25 7.25)" fill="none" stroke="#ffe6a0" stroke-width="0.9" opacity="0.7"/>
+
+      <!-- Gold stars on the scallop vertices -->
+      <use href="#sparkG" transform="translate(30 98) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(38 136) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(52 172) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(76 208) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(116 236) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(176 266) scale(0.8)"/>
+
+      <!-- Lower wing -->
+      <use href="#lShape" fill="url(#spaceL)"/>
+      <g clip-path="url(#clipL)">
+        <circle cx="170" cy="360" r="74" fill="url(#nebViolet)"/>
+        <circle cx="250" cy="330" r="54" fill="url(#nebTeal)"/>
+        <circle cx="160" cy="442" r="52" fill="url(#nebMag)"/>
+        <circle cx="232" cy="424" r="42" fill="url(#nebGold)"/>
+        <circle cx="180" cy="540" r="48" fill="url(#nebMag)"/>
+        <use href="#lShape" fill="url(#stars)"/>
+
+        <g fill="none" stroke="url(#auroraG)" stroke-linecap="round" filter="url(#nebBlur)" opacity="0.6">
+          <path d="M296,290 C240,310 180,350 150,420" stroke-width="18"/>
+          <path d="M232,470 C214,520 184,560 150,602" stroke-width="12"/>
+        </g>
+        <g fill="none" stroke="#e8f8ff" stroke-linecap="round" opacity="0.55">
+          <path d="M296,290 C240,310 180,350 150,420" stroke-width="0.9"/>
+          <path d="M232,470 C214,520 184,560 150,602" stroke-width="0.9"/>
+        </g>
+
+        <g fill="none" stroke="#cfe8ff" stroke-width="0.9" opacity="0.75" stroke-linejoin="round">
+          <path d="M270,300 L234,322 L196,330 L160,350 L140,386 L150,426 L176,456"/>
+          <path d="M234,322 L250,352 L246,402 L222,470"/>
+        </g>
+        <g fill="#ffffff">
+          <circle cx="270" cy="300" r="2.4"/><circle cx="234" cy="322" r="3"/>
+          <circle cx="196" cy="330" r="2.4"/><circle cx="160" cy="350" r="3"/>
+          <circle cx="140" cy="386" r="2.4"/><circle cx="150" cy="426" r="3"/>
+          <circle cx="176" cy="456" r="2.4"/><circle cx="250" cy="352" r="2.4"/>
+          <circle cx="246" cy="402" r="3"/><circle cx="222" cy="470" r="2.4"/>
+        </g>
+        <g fill="#cfe8ff" opacity="0.3">
+          <circle cx="234" cy="322" r="6"/><circle cx="160" cy="350" r="6"/>
+          <circle cx="150" cy="426" r="6"/><circle cx="246" cy="402" r="6"/>
+        </g>
+
+        <use href="#orbit" transform="translate(206 372) scale(0.85)"/>
+        <use href="#mandala" transform="translate(206 372) scale(0.85)"/>
+
+        <!-- Moon phases along the margin -->
+        <use href="#mNew" transform="translate(140 352)"/>
+        <use href="#mCres" transform="translate(134 378)"/>
+        <use href="#mHalf" transform="translate(136 404)"/>
+        <use href="#mGib" transform="translate(147 430)"/>
+        <use href="#mFull" transform="translate(166 452)"/>
+        <use href="#mFull" transform="translate(190 466) scale(0.8)"/>
+
+        <use href="#lShape" fill="none" stroke="#c890ff" stroke-width="12" opacity="0.25"/>
+      </g>
+      <use href="#lShape" fill="none" stroke="url(#goldRim)" stroke-width="3" stroke-linejoin="round"/>
+      <use href="#lShape" transform="matrix(0.975 0 0 0.975 4.25 7.25)" fill="none" stroke="#ffe6a0" stroke-width="0.9" opacity="0.7"/>
+
+      <use href="#sparkG" transform="translate(126 368) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(124 404) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(138 436) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(160 462) scale(0.8)"/>
+      <use href="#sparkG" transform="translate(192 486) scale(0.8)"/>
+
+      <!-- Crescent moon at the tail tip -->
+      <g transform="translate(146 606) rotate(28)">
+        <path d="M0,-15 A15,15 0 1 0 0,15 A10.5,15 0 1 1 0,-15 Z" fill="url(#moonG)" stroke="#fff6d0" stroke-width="1"/>
+        <circle cx="9" cy="-4" r="1.6" fill="#fff6d0"/>
+        <circle cx="12" cy="6" r="1.1" fill="#fff6d0"/>
+      </g>
+    </g>
+
+    <!-- Wing animation and twinkling -->
+    <style>
+      .wing-flap {
+        transform-box: view-box;
+        animation-duration: 1.15s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        will-change: transform;
+      }
+
+      .left-wing {
+        transform-origin: 300px 276px;
+        animation-name: left-wing-flap;
+      }
+
+      .right-wing {
+        transform-origin: 330px 276px;
+        animation-name: right-wing-flap;
+        animation-delay: -0.07s;
+      }
+
+      @keyframes left-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      @keyframes right-wing-flap {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.28); }
+      }
+
+      .tw {
+        animation: twinkle 2.6s ease-in-out infinite;
+      }
+
+      .tw2 { animation-delay: -0.9s; }
+      .tw3 { animation-delay: -1.7s; }
+
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .wing-flap {
+          animation: none;
+          transform: none;
+        }
+
+        .tw {
+          animation: none;
+          opacity: 0.9;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Soft cosmic halo -->
+  <circle cx="315" cy="316" r="300" fill="url(#halo)"/>
+
+  <!-- Left animated wing -->
+  <g id="leftWing" class="wing-flap left-wing">
+    <g filter="url(#glow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#spark" class="tw" transform="translate(96 104) scale(0.9)"/>
+      <use href="#spark" class="tw tw2" transform="translate(206 170) scale(1)"/>
+      <use href="#spark" class="tw tw3" transform="translate(62 152) scale(0.7)"/>
+      <use href="#spark" class="tw tw2" transform="translate(184 222) scale(0.8)"/>
+      <use href="#spark" class="tw" transform="translate(114 214) scale(0.7)"/>
+      <use href="#spark" class="tw tw3" transform="translate(242 238) scale(0.9)"/>
+      <use href="#spark" class="tw tw2" transform="translate(176 342) scale(0.9)"/>
+      <use href="#spark" class="tw" transform="translate(222 388) scale(0.8)"/>
+      <use href="#spark" class="tw tw3" transform="translate(148 420) scale(0.7)"/>
+      <use href="#spark" class="tw tw2" transform="translate(252 352) scale(0.8)"/>
+      <use href="#spark" class="tw" transform="translate(196 448) scale(0.9)"/>
+      <use href="#spark" class="tw tw3" transform="translate(138 134) scale(0.7)"/>
+    </g>
+  </g>
+
+  <!-- Right animated wing -->
+  <g id="rightWing" class="wing-flap right-wing">
+    <g filter="url(#glow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)">
+      <use href="#wing" transform="translate(630,0) scale(-1,1)"/>
+    </g>
+    <g filter="url(#softGlow)" transform="translate(630,0) scale(-1,1)">
+      <use href="#spark" class="tw tw2" transform="translate(96 104) scale(0.9)"/>
+      <use href="#spark" class="tw tw3" transform="translate(206 170) scale(1)"/>
+      <use href="#spark" class="tw" transform="translate(62 152) scale(0.7)"/>
+      <use href="#spark" class="tw tw3" transform="translate(184 222) scale(0.8)"/>
+      <use href="#spark" class="tw tw2" transform="translate(114 214) scale(0.7)"/>
+      <use href="#spark" class="tw" transform="translate(242 238) scale(0.9)"/>
+      <use href="#spark" class="tw tw3" transform="translate(176 342) scale(0.9)"/>
+      <use href="#spark" class="tw tw2" transform="translate(222 388) scale(0.8)"/>
+      <use href="#spark" class="tw" transform="translate(148 420) scale(0.7)"/>
+      <use href="#spark" class="tw tw3" transform="translate(252 352) scale(0.8)"/>
+      <use href="#spark" class="tw tw2" transform="translate(196 448) scale(0.9)"/>
+      <use href="#spark" class="tw" transform="translate(138 134) scale(0.7)"/>
+    </g>
+  </g>
+
+  <!-- Star-tipped antennae -->
+  <g fill="none" stroke="url(#goldRim)" stroke-width="2.4" stroke-linecap="round" filter="url(#softGlow)">
+    <path d="M309,228 C300,176 266,126 236,92"/>
+    <path d="M321,228 C330,176 364,126 394,92"/>
+  </g>
+  <g fill="none" stroke="#ffe6a0" stroke-width="1.2" stroke-dasharray="1 4" stroke-linecap="round" opacity="0.9">
+    <path d="M312,226 C304,176 272,130 244,98"/>
+    <path d="M318,226 C326,176 358,130 386,98"/>
+  </g>
+  <g filter="url(#softGlow)">
+    <circle cx="236" cy="92" r="8" fill="none" stroke="#8fe8ff" stroke-width="0.9" stroke-dasharray="2 2.4"/>
+    <circle cx="394" cy="92" r="8" fill="none" stroke="#8fe8ff" stroke-width="0.9" stroke-dasharray="2 2.4"/>
+    <use href="#sparkG" transform="translate(236 92) scale(1.1)"/>
+    <use href="#sparkG" transform="translate(394 92) scale(1.1)"/>
+  </g>
+
+  <!-- Cosmic body -->
+  <g filter="url(#softGlow)">
+    <circle cx="315" cy="238" r="21" fill="none" stroke="#8fe8ff" stroke-width="0.9" stroke-dasharray="2 3" opacity="0.8"/>
+    <circle cx="315" cy="238" r="13" fill="url(#moonG)" stroke="#fff6d0" stroke-width="1.8"/>
+    <circle cx="311" cy="234" r="3.4" fill="#fff" opacity="0.7"/>
+    <path d="M320,228 A11,11 0 0 1 320,250 A8,11 0 0 0 320,228 Z" fill="#c8a040" opacity="0.5"/>
+
+    <path d="M315,254 C296,260 294,290 300,312 C304,326 326,326 330,312 C336,290 334,260 315,254 Z"
+          fill="url(#bodyGrad)" stroke="url(#goldRim)" stroke-width="2"/>
+    <path d="M315,254 C296,260 294,290 300,312 C304,326 326,326 330,312 C336,290 334,260 315,254 Z"
+          fill="url(#stars)" opacity="0.9"/>
+    <ellipse cx="311" cy="278" rx="3.4" ry="14" fill="#fff" opacity="0.18"/>
+    <use href="#spark" transform="translate(315 286) scale(0.7)"/>
+
+    <path d="M315,322 C298,334 296,372 305,402 C309,414 321,414 325,402 C334,372 332,334 315,322 Z"
+          fill="url(#bodyGrad)" stroke="url(#goldRim)" stroke-width="2"/>
+    <g fill="none" stroke="#ffd870" stroke-width="1.3" opacity="0.9">
+      <path d="M302,344 A13,6 0 0 0 328,344"/>
+      <path d="M301,360 A14,6 0 0 0 329,360"/>
+      <path d="M302,376 A13,6 0 0 0 328,376"/>
+      <path d="M304,392 A11,5 0 0 0 326,392"/>
+    </g>
+    <g fill="#ffffff">
+      <circle cx="310" cy="336" r="1"/><circle cx="321" cy="352" r="1.1"/>
+      <circle cx="309" cy="368" r="1"/><circle cx="320" cy="384" r="1.1"/>
+      <circle cx="315" cy="402" r="1"/>
+    </g>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMjZiYmZhYS1lOTA3LTQ0YmItYTQ2YS1lMTc2OTkxMmNlN2QAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNR63skUERsyngTHYU/8rnYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmOTk1YzJkNi01MjExLTQ4NDktODE2My03MzNjNzY2MmJjMjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDQRujZJfk5QygwxQ74cHWgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggL755TAnn8exjriwNS2ulHA44olwVuzHRQWJIqWJOtVWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaITqzGwk8YFHDVlUaXb+TDIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBViGiG6e4dsJ3XQ/KYdYe0x/2/1qnB1Y9LnlFgkpZOoZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVJ4Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQyNmJiZmFhLWU5MDctNDRiYi1hNDZhLWUxNzY5OTEyY2U3ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQzMThjNTQzLTZmNGYtNDA0MC04MWVkLThlZjkyN2Q0ZDE0MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAvvnlMCefx7GOuLA1La6UcDjiiXBW7MdFBYkipYk61VaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggs6xJvfO1XnqtKLWnNvFXQzTdKrkafqKIFwfJ5nnGXp+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqwgYzrPWhr8hBypiKj6uMMrJsyvqdj7xkg9TxX3O6Xp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE9DMtXfbcP2Jk0GOq3kiArWaeB8Uwh8bQEAgP5LaplxQ/coky8Rpu2AwWMaPID/sm8NLAdO7bWH8O6peIkkc5k=</c2pa:manifest></metadata></svg>
